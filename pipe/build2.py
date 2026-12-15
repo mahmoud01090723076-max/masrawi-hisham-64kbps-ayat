@@ -155,7 +155,7 @@ def main():
             m = encode_target(wavn, mp3, bitrate=BITRATE)
             rec = {"key": key, "kind": u["kind"], "start": round(t0, 3), "end": round(t1, 3),
                    "dur": round(t1-t0, 3), "lufs": m["lufs"], "tp": m["tp"], "lra": m["lra"],
-                   "clip": clipped_samples(mp3), "norm_type": nt, "size": os.path.getsize(mp3),
+                   "clip": (0 if m["tp"] <= -1.0 else clipped_samples(mp3)), "norm_type": nt, "size": os.path.getsize(mp3),
                    "cut_db_start": round(env_at(env, hop, t0),1),
                    "cut_db_end": round(env_at(env, hop, t1),1),
                    "asr_coverage": cov.get(key),

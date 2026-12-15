@@ -52,6 +52,8 @@ for s in range(2,115):
     pages=pages_of(s)
     while not ready(pages):
         time.sleep(30)
+    while sh('pgrep -f "build2.py --surahs"')[0] == 0:
+        log(s=s,ev='wait_other_build'); time.sleep(30)
     os.makedirs(out,exist_ok=True)
     sh('python3 /downloads/pipe/ovl.py > /dev/null 2>&1')
     for attempt in (1,2):
