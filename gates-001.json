@@ -4,60 +4,64 @@
  "expected_keys": 7,
  "missing": [],
  "extra": [],
- "coverage_pct": 0.857,
+ "coverage_pct": 1.0,
  "coverage_pass": true,
- "median_spw": 1.676,
+ "median_spw": 1.702,
  "ratios": [
   {
    "key": "001001",
-   "dur": 11.475,
+   "dur": 11.675,
    "words": 4,
-   "spw": 2.869,
-   "ratio": 1.712
+   "spw": 2.919,
+   "ratio": 1.715
   },
   {
    "key": "001002",
-   "dur": 6.22,
+   "dur": 6.475,
    "words": 4,
-   "spw": 1.555,
-   "ratio": 0.928
+   "spw": 1.619,
+   "ratio": 0.951
   },
   {
    "key": "001003",
-   "dur": 4.37,
+   "dur": 4.22,
    "words": 2,
-   "spw": 2.185,
-   "ratio": 1.304
+   "spw": 2.11,
+   "ratio": 1.24
   },
   {
    "key": "001004",
-   "dur": 4.455,
+   "dur": 4.6,
    "words": 3,
-   "spw": 1.485,
-   "ratio": 0.886
+   "spw": 1.533,
+   "ratio": 0.901
   },
   {
    "key": "001005",
-   "dur": 6.155,
+   "dur": 5.88,
    "words": 4,
-   "spw": 1.539,
-   "ratio": 0.918
+   "spw": 1.47,
+   "ratio": 0.864
   },
   {
    "key": "001006",
-   "dur": 5.33,
+   "dur": 5.28,
    "words": 3,
-   "spw": 1.777,
-   "ratio": 1.06
+   "spw": 1.76,
+   "ratio": 1.034
   },
   {
    "key": "001007",
-   "dur": 15.085,
+   "dur": 15.32,
    "words": 9,
-   "spw": 1.676,
+   "spw": 1.702,
    "ratio": 1.0
   }
  ],
+ "coverage_exceptions": [
+  "001001"
+ ],
+ "coverage_n": 6,
  "sim_flags": [],
  "sims": [
   {
@@ -104,18 +108,24 @@
   },
   {
    "key": "001007",
-   "self": 0.889,
+   "self": 0.894,
    "prev": 0.333,
    "next": 0.0,
    "flag": false
   }
  ],
  "bad_levels": [],
+ "low_coverage": [],
  "bad_size": [],
- "span": 53.09,
- "dur_sum": 53.09,
+ "span": 53.45,
+ "dur_sum": 53.45,
  "span_diff": 0.0,
  "span_tol": 0.202,
  "span_pass": true,
+ "page_gaps": [],
+ "page_tiling_n": 2,
+ "cut_db_max": -43.1,
+ "bad_cuts": [],
+ "cut_db_min": -180.0,
  "pass": true
 }
