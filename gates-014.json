@@ -4,373 +4,373 @@
  "expected_keys": 53,
  "missing": [],
  "extra": [],
- "coverage_pct": 0.962,
+ "coverage_pct": 0.981,
  "coverage_pass": true,
- "median_spw": 1.513,
+ "median_spw": 1.516,
  "ratios": [
   {
    "key": "014001",
-   "dur": 30.1,
+   "dur": 30.99,
    "words": 16,
-   "spw": 1.881,
-   "ratio": 1.243
+   "spw": 1.937,
+   "ratio": 1.278
   },
   {
    "key": "014002",
-   "dur": 18.05,
+   "dur": 18.2,
    "words": 14,
-   "spw": 1.289,
-   "ratio": 0.852
+   "spw": 1.3,
+   "ratio": 0.858
   },
   {
    "key": "014003",
-   "dur": 27.0,
+   "dur": 25.81,
    "words": 16,
-   "spw": 1.688,
-   "ratio": 1.116
+   "spw": 1.613,
+   "ratio": 1.064
   },
   {
    "key": "014004",
-   "dur": 27.63,
+   "dur": 28.655,
    "words": 19,
-   "spw": 1.454,
-   "ratio": 0.961
+   "spw": 1.508,
+   "ratio": 0.995
   },
   {
    "key": "014005",
-   "dur": 34.85,
+   "dur": 34.86,
    "words": 21,
    "spw": 1.66,
-   "ratio": 1.097
+   "ratio": 1.095
   },
   {
    "key": "014006",
-   "dur": 41.915,
+   "dur": 42.065,
    "words": 26,
-   "spw": 1.612,
-   "ratio": 1.065
+   "spw": 1.618,
+   "ratio": 1.067
   },
   {
    "key": "014007",
-   "dur": 18.495,
+   "dur": 18.35,
    "words": 11,
-   "spw": 1.681,
-   "ratio": 1.111
+   "spw": 1.668,
+   "ratio": 1.1
   },
   {
    "key": "014008",
-   "dur": 19.665,
+   "dur": 19.53,
    "words": 13,
-   "spw": 1.513,
-   "ratio": 1.0
+   "spw": 1.502,
+   "ratio": 0.991
   },
   {
    "key": "014009",
-   "dur": 61.625,
+   "dur": 61.4,
    "words": 37,
-   "spw": 1.666,
-   "ratio": 1.101
+   "spw": 1.659,
+   "ratio": 1.094
   },
   {
    "key": "014010",
-   "dur": 52.08,
+   "dur": 52.36,
    "words": 33,
-   "spw": 1.578,
-   "ratio": 1.043
+   "spw": 1.587,
+   "ratio": 1.047
   },
   {
    "key": "014011",
-   "dur": 39.74,
+   "dur": 40.1,
    "words": 29,
-   "spw": 1.37,
-   "ratio": 0.905
+   "spw": 1.383,
+   "ratio": 0.912
   },
   {
    "key": "014012",
-   "dur": 28.78,
+   "dur": 26.33,
    "words": 17,
-   "spw": 1.693,
-   "ratio": 1.119
+   "spw": 1.549,
+   "ratio": 1.022
   },
   {
    "key": "014013",
-   "dur": 26.68,
+   "dur": 27.49,
    "words": 16,
-   "spw": 1.667,
-   "ratio": 1.102
+   "spw": 1.718,
+   "ratio": 1.133
   },
   {
    "key": "014014",
-   "dur": 15.48,
+   "dur": 15.61,
    "words": 10,
-   "spw": 1.548,
-   "ratio": 1.023
+   "spw": 1.561,
+   "ratio": 1.03
   },
   {
    "key": "014015",
-   "dur": 8.69,
+   "dur": 9.96,
    "words": 5,
-   "spw": 1.738,
-   "ratio": 1.149
+   "spw": 1.992,
+   "ratio": 1.314
   },
   {
    "key": "014016",
-   "dur": 12.96,
+   "dur": 11.56,
    "words": 7,
-   "spw": 1.851,
-   "ratio": 1.223
+   "spw": 1.651,
+   "ratio": 1.089
   },
   {
    "key": "014017",
-   "dur": 22.835,
+   "dur": 21.69,
    "words": 16,
-   "spw": 1.427,
-   "ratio": 0.943
+   "spw": 1.356,
+   "ratio": 0.894
   },
   {
    "key": "014018",
-   "dur": 25.355,
+   "dur": 26.23,
    "words": 22,
-   "spw": 1.153,
-   "ratio": 0.762
+   "spw": 1.192,
+   "ratio": 0.786
   },
   {
    "key": "014019",
-   "dur": 17.55,
+   "dur": 19.46,
    "words": 14,
-   "spw": 1.254,
-   "ratio": 0.829
+   "spw": 1.39,
+   "ratio": 0.917
   },
   {
    "key": "014020",
-   "dur": 8.795,
+   "dur": 6.32,
    "words": 5,
-   "spw": 1.759,
-   "ratio": 1.163
+   "spw": 1.264,
+   "ratio": 0.834
   },
   {
    "key": "014021",
-   "dur": 46.06,
+   "dur": 48.535,
    "words": 34,
-   "spw": 1.355,
-   "ratio": 0.896
+   "spw": 1.427,
+   "ratio": 0.941
   },
   {
    "key": "014022",
-   "dur": 68.435,
+   "dur": 65.385,
    "words": 44,
-   "spw": 1.555,
-   "ratio": 1.028
+   "spw": 1.486,
+   "ratio": 0.98
   },
   {
    "key": "014023",
-   "dur": 23.375,
+   "dur": 24.13,
    "words": 17,
-   "spw": 1.375,
-   "ratio": 0.909
+   "spw": 1.419,
+   "ratio": 0.936
   },
   {
    "key": "014024",
-   "dur": 21.395,
+   "dur": 23.69,
    "words": 15,
-   "spw": 1.426,
-   "ratio": 0.942
+   "spw": 1.579,
+   "ratio": 1.042
   },
   {
    "key": "014025",
    "dur": 16.57,
    "words": 12,
    "spw": 1.381,
-   "ratio": 0.913
+   "ratio": 0.911
   },
   {
    "key": "014026",
-   "dur": 19.12,
+   "dur": 18.78,
    "words": 13,
-   "spw": 1.471,
-   "ratio": 0.972
+   "spw": 1.445,
+   "ratio": 0.953
   },
   {
    "key": "014027",
-   "dur": 21.39,
+   "dur": 21.73,
    "words": 18,
-   "spw": 1.188,
-   "ratio": 0.785
+   "spw": 1.207,
+   "ratio": 0.796
   },
   {
    "key": "014028",
-   "dur": 16.825,
+   "dur": 13.97,
    "words": 12,
-   "spw": 1.402,
-   "ratio": 0.927
+   "spw": 1.164,
+   "ratio": 0.768
   },
   {
    "key": "014029",
-   "dur": 7.605,
+   "dur": 7.92,
    "words": 4,
-   "spw": 1.901,
-   "ratio": 1.256
+   "spw": 1.98,
+   "ratio": 1.306
   },
   {
    "key": "014030",
-   "dur": 18.655,
+   "dur": 19.57,
    "words": 12,
-   "spw": 1.555,
-   "ratio": 1.028
+   "spw": 1.631,
+   "ratio": 1.076
   },
   {
    "key": "014031",
-   "dur": 27.415,
+   "dur": 27.01,
    "words": 21,
-   "spw": 1.305,
-   "ratio": 0.863
+   "spw": 1.286,
+   "ratio": 0.848
   },
   {
    "key": "014032",
-   "dur": 32.685,
+   "dur": 32.91,
    "words": 25,
-   "spw": 1.307,
-   "ratio": 0.864
+   "spw": 1.316,
+   "ratio": 0.868
   },
   {
    "key": "014033",
-   "dur": 13.465,
+   "dur": 15.27,
    "words": 9,
-   "spw": 1.496,
-   "ratio": 0.989
+   "spw": 1.697,
+   "ratio": 1.119
   },
   {
    "key": "014034",
    "dur": 23.18,
    "words": 15,
    "spw": 1.545,
-   "ratio": 1.021
+   "ratio": 1.019
   },
   {
    "key": "014035",
-   "dur": 19.695,
+   "dur": 16.84,
    "words": 13,
-   "spw": 1.515,
-   "ratio": 1.001
+   "spw": 1.295,
+   "ratio": 0.854
   },
   {
    "key": "014036",
-   "dur": 20.69,
+   "dur": 23.545,
    "words": 15,
-   "spw": 1.379,
-   "ratio": 0.911
+   "spw": 1.57,
+   "ratio": 1.036
   },
   {
    "key": "014037",
    "dur": 46.805,
    "words": 26,
    "spw": 1.8,
-   "ratio": 1.19
+   "ratio": 1.187
   },
   {
    "key": "014038",
-   "dur": 22.075,
+   "dur": 18.48,
    "words": 18,
-   "spw": 1.226,
-   "ratio": 0.81
+   "spw": 1.027,
+   "ratio": 0.677
   },
   {
    "key": "014039",
-   "dur": 15.435,
+   "dur": 17.09,
    "words": 13,
-   "spw": 1.187,
-   "ratio": 0.785
+   "spw": 1.315,
+   "ratio": 0.867
   },
   {
    "key": "014040",
-   "dur": 9.6,
+   "dur": 11.54,
    "words": 9,
-   "spw": 1.067,
-   "ratio": 0.705
+   "spw": 1.282,
+   "ratio": 0.846
   },
   {
    "key": "014041",
    "dur": 12.425,
    "words": 8,
    "spw": 1.553,
-   "ratio": 1.026
+   "ratio": 1.024
   },
   {
    "key": "014042",
    "dur": 23.235,
    "words": 13,
    "spw": 1.787,
-   "ratio": 1.181
+   "ratio": 1.179
   },
   {
    "key": "014043",
    "dur": 10.73,
    "words": 9,
    "spw": 1.192,
-   "ratio": 0.788
+   "ratio": 0.786
   },
   {
    "key": "014044",
-   "dur": 42.49,
+   "dur": 41.67,
    "words": 26,
-   "spw": 1.634,
-   "ratio": 1.08
+   "spw": 1.603,
+   "ratio": 1.057
   },
   {
    "key": "014045",
-   "dur": 22.415,
+   "dur": 20.34,
    "words": 14,
-   "spw": 1.601,
-   "ratio": 1.058
+   "spw": 1.453,
+   "ratio": 0.958
   },
   {
    "key": "014046",
-   "dur": 12.125,
+   "dur": 13.77,
    "words": 12,
-   "spw": 1.01,
-   "ratio": 0.668
+   "spw": 1.147,
+   "ratio": 0.757
   },
   {
    "key": "014047",
-   "dur": 16.14,
+   "dur": 17.12,
    "words": 11,
-   "spw": 1.467,
-   "ratio": 0.97
+   "spw": 1.556,
+   "ratio": 1.026
   },
   {
    "key": "014048",
-   "dur": 14.8,
+   "dur": 15.07,
    "words": 10,
-   "spw": 1.48,
-   "ratio": 0.978
+   "spw": 1.507,
+   "ratio": 0.994
   },
   {
    "key": "014049",
    "dur": 9.06,
    "words": 6,
    "spw": 1.51,
-   "ratio": 0.998
+   "ratio": 0.996
   },
   {
    "key": "014050",
-   "dur": 16.6,
+   "dur": 13.08,
    "words": 6,
-   "spw": 2.767,
-   "ratio": 1.829
+   "spw": 2.18,
+   "ratio": 1.438
   },
   {
    "key": "014051",
-   "dur": 14.39,
+   "dur": 15.16,
    "words": 10,
-   "spw": 1.439,
-   "ratio": 0.951
+   "spw": 1.516,
+   "ratio": 1.0
   },
   {
    "key": "014052",
-   "dur": 30.67,
+   "dur": 31.895,
    "words": 13,
-   "spw": 2.359,
-   "ratio": 1.559
+   "spw": 2.453,
+   "ratio": 1.618
   }
  ],
  "coverage_exceptions": [],
@@ -379,23 +379,23 @@
  "sims": [
   {
    "key": "014000",
-   "self": 0.905,
+   "self": 0.974,
    "prev": 0.0,
    "next": 0.0,
    "flag": false
   },
   {
    "key": "014001",
-   "self": 0.938,
+   "self": 1.0,
    "prev": 0.0,
-   "next": 0.214,
+   "next": 0.286,
    "flag": false
   },
   {
    "key": "014002",
-   "self": 0.911,
-   "prev": 0.188,
-   "next": 0.062,
+   "self": 0.952,
+   "prev": 0.25,
+   "next": 0.125,
    "flag": false
   },
   {
@@ -407,23 +407,23 @@
   },
   {
    "key": "014004",
-   "self": 0.874,
-   "prev": 0.125,
+   "self": 0.92,
+   "prev": 0.188,
    "next": 0.19,
    "flag": false
   },
   {
    "key": "014005",
-   "self": 0.952,
-   "prev": 0.316,
+   "self": 1.0,
+   "prev": 0.263,
    "next": 0.231,
    "flag": false
   },
   {
    "key": "014006",
-   "self": 0.914,
+   "self": 0.929,
    "prev": 0.333,
-   "next": 0.273,
+   "next": 0.364,
    "flag": false
   },
   {
@@ -435,16 +435,16 @@
   },
   {
    "key": "014008",
-   "self": 0.866,
-   "prev": 0.091,
-   "next": 0.108,
+   "self": 0.929,
+   "prev": 0.182,
+   "next": 0.135,
    "flag": false
   },
   {
    "key": "014009",
-   "self": 0.911,
+   "self": 0.918,
    "prev": 0.538,
-   "next": 0.152,
+   "next": 0.182,
    "flag": false
   },
   {
@@ -456,22 +456,22 @@
   },
   {
    "key": "014011",
-   "self": 0.88,
-   "prev": 0.242,
+   "self": 0.9,
+   "prev": 0.273,
    "next": 0.471,
    "flag": false
   },
   {
    "key": "014012",
    "self": 0.941,
-   "prev": 0.172,
+   "prev": 0.241,
    "next": 0.25,
    "flag": false
   },
   {
    "key": "014013",
-   "self": 0.938,
-   "prev": 0.118,
+   "self": 1.0,
+   "prev": 0.176,
    "next": 0.4,
    "flag": false
   },
@@ -484,7 +484,7 @@
   },
   {
    "key": "014015",
-   "self": 0.8,
+   "self": 1.0,
    "prev": 0.1,
    "next": 0.0,
    "flag": false
@@ -505,14 +505,14 @@
   },
   {
    "key": "014018",
-   "self": 0.864,
+   "self": 0.955,
    "prev": 0.188,
    "next": 0.071,
    "flag": false
   },
   {
    "key": "014019",
-   "self": 0.889,
+   "self": 0.929,
    "prev": 0.136,
    "next": 0.2,
    "flag": false
@@ -526,30 +526,30 @@
   },
   {
    "key": "014021",
-   "self": 0.882,
+   "self": 0.912,
    "prev": 0.4,
    "next": 0.227,
    "flag": false
   },
   {
    "key": "014022",
-   "self": 0.932,
+   "self": 0.948,
    "prev": 0.206,
    "next": 0.647,
    "flag": false
   },
   {
    "key": "014023",
-   "self": 0.824,
-   "prev": 0.114,
-   "next": 0.133,
+   "self": 0.941,
+   "prev": 0.159,
+   "next": 0.067,
    "flag": false
   },
   {
    "key": "014024",
-   "self": 0.889,
+   "self": 1.0,
    "prev": 0.176,
-   "next": 0.25,
+   "next": 0.333,
    "flag": false
   },
   {
@@ -563,54 +563,54 @@
    "key": "014026",
    "self": 0.923,
    "prev": 0.167,
-   "next": 0.111,
+   "next": 0.056,
    "flag": false
   },
   {
    "key": "014027",
-   "self": 0.897,
+   "self": 0.944,
    "prev": 0.154,
-   "next": 0.167,
+   "next": 0.25,
    "flag": false
   },
   {
    "key": "014028",
-   "self": 0.917,
-   "prev": 0.222,
+   "self": 0.929,
+   "prev": 0.167,
    "next": 0.0,
    "flag": false
   },
   {
    "key": "014029",
-   "self": 0.609,
-   "prev": 0.083,
+   "self": 0.878,
+   "prev": 0.0,
    "next": 0.083,
    "flag": false
   },
   {
    "key": "014030",
-   "self": 0.819,
+   "self": 0.937,
    "prev": 0.5,
    "next": 0.143,
    "flag": false
   },
   {
    "key": "014031",
-   "self": 0.81,
+   "self": 0.857,
    "prev": 0.25,
-   "next": 0.2,
+   "next": 0.16,
    "flag": false
   },
   {
    "key": "014032",
-   "self": 0.88,
-   "prev": 0.095,
+   "self": 0.96,
+   "prev": 0.238,
    "next": 0.556,
    "flag": false
   },
   {
    "key": "014033",
-   "self": 0.85,
+   "self": 1.0,
    "prev": 0.2,
    "next": 0.067,
    "flag": false
@@ -626,14 +626,14 @@
    "key": "014035",
    "self": 0.923,
    "prev": 0.2,
-   "next": 0.333,
+   "next": 0.2,
    "flag": false
   },
   {
    "key": "014036",
-   "self": 0.87,
-   "prev": 0.154,
-   "next": 0.154,
+   "self": 1.0,
+   "prev": 0.231,
+   "next": 0.269,
    "flag": false
   },
   {
@@ -646,22 +646,22 @@
   {
    "key": "014038",
    "self": 0.944,
-   "prev": 0.269,
-   "next": 0.308,
+   "prev": 0.192,
+   "next": 0.231,
    "flag": false
   },
   {
    "key": "014039",
-   "self": 0.727,
+   "self": 0.932,
    "prev": 0.111,
    "next": 0.222,
    "flag": false
   },
   {
    "key": "014040",
-   "self": 0.706,
-   "prev": 0.077,
-   "next": 0.125,
+   "self": 0.889,
+   "prev": 0.154,
+   "next": 0.375,
    "flag": false
   },
   {
@@ -695,27 +695,27 @@
   {
    "key": "014045",
    "self": 1.0,
-   "prev": 0.192,
+   "prev": 0.231,
    "next": 0.083,
    "flag": false
   },
   {
    "key": "014046",
-   "self": 0.813,
+   "self": 1.0,
    "prev": 0.071,
    "next": 0.182,
    "flag": false
   },
   {
    "key": "014047",
-   "self": 0.818,
-   "prev": 0.083,
+   "self": 0.909,
+   "prev": 0.167,
    "next": 0.1,
    "flag": false
   },
   {
    "key": "014048",
-   "self": 0.845,
+   "self": 0.9,
    "prev": 0.182,
    "next": 0.167,
    "flag": false
@@ -731,19 +731,19 @@
    "key": "014050",
    "self": 1.0,
    "prev": 0.0,
-   "next": 0.3,
+   "next": 0.2,
    "flag": false
   },
   {
    "key": "014051",
-   "self": 0.706,
+   "self": 0.972,
    "prev": 0.167,
    "next": 0.231,
    "flag": false
   },
   {
    "key": "014052",
-   "self": 0.846,
+   "self": 1.0,
    "prev": 0.4,
    "next": 0.0,
    "flag": false
@@ -752,8 +752,8 @@
  "bad_levels": [],
  "low_coverage": [],
  "bad_size": [],
- "span": 1261.215,
- "dur_sum": 1261.215,
+ "span": 1260.005,
+ "dur_sum": 1260.005,
  "span_diff": -0.0,
  "span_tol": 1.398,
  "span_pass": true,
@@ -761,12 +761,18 @@
   {
    "page": 255,
    "span": 165.25,
-   "covered": 144.493,
-   "uncovered": 20.757
+   "covered": 144.808,
+   "uncovered": 20.442
+  },
+  {
+   "page": 261,
+   "span": 189.074,
+   "covered": 187.301,
+   "uncovered": 1.773
   }
  ],
  "page_tiling_n": 9,
- "cut_db_max": -17.9,
+ "cut_db_max": -15.7,
  "bad_cuts": [],
  "cut_db_min": -115.0,
  "pass": true
