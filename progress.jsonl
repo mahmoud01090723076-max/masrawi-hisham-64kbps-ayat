@@ -125,3 +125,16 @@
 {"s": 4, "ev": "already_pass", "ts": "17:06:55"}
 {"s": 5, "ev": "already_pass", "ts": "17:06:55"}
 {"s": 6, "ev": "already_pass", "ts": "17:06:55"}
+{"s": 7, "ev": "gate", "attempt": 1, "pass_": false, "cov": 0.985, "miss": 0, "flags": 1, "span": 0.0, "ts": "17:20:07"}
+{"s": 2, "ev": "already_pass", "ts": "17:22:41"}
+{"s": 3, "ev": "already_pass", "ts": "17:22:41"}
+{"s": 4, "ev": "already_pass", "ts": "17:22:41"}
+{"s": 5, "ev": "already_pass", "ts": "17:22:41"}
+{"s": 6, "ev": "already_pass", "ts": "17:22:41"}
+{"s": 7, "ev": "already_pass", "ts": "17:22:41"}
+{"s": 8, "ev": "gate", "attempt": 1, "pass_": true, "cov": 0.987, "miss": 0, "flags": 0, "span": -0.0, "ts": "17:27:32"}
+{"s": 8, "ev": "pushed", "files": 79, "remote": "91076ee9", "ts": "17:27:42"}
+{"s": 9, "ev": "gate", "attempt": 1, "pass_": true, "cov": 1.0, "miss": 0, "flags": 0, "span": -0.0, "ts": "17:36:47"}
+{"s": 9, "ev": "pushed", "files": 132, "remote": "14426a3d", "ts": "17:37:04"}
+{"s": 10, "ev": "gate", "attempt": 1, "pass_": true, "cov": 0.972, "miss": 0, "flags": 0, "span": 0.0, "ts": "17:44:01"}
+{"s": 10, "ev": "pushed", "files": 113, "remote": "1fbfd782", "ts": "17:44:14"}

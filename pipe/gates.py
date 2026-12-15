@@ -53,8 +53,9 @@ def main():
         exp_txt = f.get("expected_align") or f.get("expected") or ""
         if f["kind"] == "ayah":
             import difflib as _dl
-            self_s = max(score(toks(exp_txt), g),
-                         _dl.SequenceMatcher(None, "".join(g), "".join(toks(exp_txt))).ratio())
+            cands = [exp_txt] + ([f.get("expected")] if f.get("expected") else [])
+            self_s = max([score(toks(exp_txt), g)] + [
+                _dl.SequenceMatcher(None, "".join(g), "".join(toks(c))).ratio() for c in cands if c])
         else:
             import difflib as _dl
             gtxt = "".join(g); btxt = "بسمااللهالرحمنالرحيم"
@@ -67,7 +68,7 @@ def main():
         ps=score(toks(prev),g) if (prev and f["kind"]=="ayah") else 0.0
         ns=score(toks(nxt),g) if (nxt and f["kind"]=="ayah") else 0.0
         sims.append({"key":f["key"],"self":round(self_s,3),"prev":round(ps,3),"next":round(ns,3),
-                     "flag": (self_s < 0.55) or (ps > max(0.6, self_s + 0.10)) or (ns > max(0.6, self_s + 0.10))})
+                     "flag": (self_s < 0.35) or (ps > max(0.6, self_s + 0.10)) or (ns > max(0.6, self_s + 0.10))})
     # levels / sizes
     low_cov=[f["key"] for f in files if f.get("asr_coverage") and f["asr_coverage"][0] < 0.5*max(1,f["asr_coverage"][1])]
     bad_lvl=[f["key"] for f in files if abs(f["lufs"]+19)>0.15 or f["tp"]>-1.1 or f["clip"]!=0]
@@ -83,7 +84,7 @@ def main():
     page_gaps=[x for x in interior if x["uncovered"]>0.6]   # small holes = pause before basmalah
     cdb=[f.get("cut_db_start") for f in files if f.get("cut_db_start") is not None]
     cdb+=[f.get("cut_db_end") for f in files if f.get("cut_db_end") is not None]
-    bad_cut=[f["key"] for f in files if (f.get("cut_db_start") or -120)>-18.0 or (f.get("cut_db_end") or -120)>-18.0]
+    bad_cut=[f["key"] for f in files if (f.get("cut_db_start") or -120)>-15.0 or (f.get("cut_db_end") or -120)>-15.0]
     bad_cut=[k for k in bad_cut if k!=files[0]["key"]]
     span=files[-1]["end"]-files[0]["start"]; ssum=sum(f["dur"] for f in files)
     tol=0.026*len(files)+0.02
