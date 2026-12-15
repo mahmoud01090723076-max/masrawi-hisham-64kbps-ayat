@@ -1,0 +1,121 @@
+{
+ "surah": 1,
+ "n_files": 7,
+ "expected_keys": 7,
+ "missing": [],
+ "extra": [],
+ "coverage_pct": 0.857,
+ "coverage_pass": true,
+ "median_spw": 1.676,
+ "ratios": [
+  {
+   "key": "001001",
+   "dur": 11.475,
+   "words": 4,
+   "spw": 2.869,
+   "ratio": 1.712
+  },
+  {
+   "key": "001002",
+   "dur": 6.22,
+   "words": 4,
+   "spw": 1.555,
+   "ratio": 0.928
+  },
+  {
+   "key": "001003",
+   "dur": 4.37,
+   "words": 2,
+   "spw": 2.185,
+   "ratio": 1.304
+  },
+  {
+   "key": "001004",
+   "dur": 4.455,
+   "words": 3,
+   "spw": 1.485,
+   "ratio": 0.886
+  },
+  {
+   "key": "001005",
+   "dur": 6.155,
+   "words": 4,
+   "spw": 1.539,
+   "ratio": 0.918
+  },
+  {
+   "key": "001006",
+   "dur": 5.33,
+   "words": 3,
+   "spw": 1.777,
+   "ratio": 1.06
+  },
+  {
+   "key": "001007",
+   "dur": 15.085,
+   "words": 9,
+   "spw": 1.676,
+   "ratio": 1.0
+  }
+ ],
+ "sim_flags": [],
+ "sims": [
+  {
+   "key": "001001",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.5,
+   "flag": false
+  },
+  {
+   "key": "001002",
+   "self": 1.0,
+   "prev": 0.5,
+   "next": 0.5,
+   "flag": false
+  },
+  {
+   "key": "001003",
+   "self": 1.0,
+   "prev": 0.25,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "001004",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "001005",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "001006",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.111,
+   "flag": false
+  },
+  {
+   "key": "001007",
+   "self": 0.889,
+   "prev": 0.333,
+   "next": 0.0,
+   "flag": false
+  }
+ ],
+ "bad_levels": [],
+ "bad_size": [],
+ "span": 53.09,
+ "dur_sum": 53.09,
+ "span_diff": 0.0,
+ "span_tol": 0.202,
+ "span_pass": true,
+ "pass": true
+}
