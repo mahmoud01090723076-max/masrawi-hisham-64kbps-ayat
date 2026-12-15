@@ -93,10 +93,14 @@ def gap_cut(env, hop, t_a, t_b, thr_floor=-26.0):
 def sim(a, b):
     if a == b:
         return 1.0
-    if not a or not b:
+    la = len(a); lb = len(b)
+    if not la or not lb:
         return 0.0
-    r = difflib.SequenceMatcher(None, a, b).ratio()
-    return r
+    lo = la if la < lb else lb
+    hi = lb if la < lb else la
+    if 3 * lo < hi:          # ratio can never reach 0.5
+        return 0.0
+    return difflib.SequenceMatcher(None, a, b).ratio()
 
 
 def align(exp, got, gap=-0.9, thresh=0.55):
@@ -162,13 +166,19 @@ def build_units(q, ayah_indices, asr, pairs):
     e2a = {}
     for e, a in pairs:
         e2a[e] = a
-    # basmalah runs in ASR
+    # basmalah runs in ASR: a run of the four basmalah words that is not
+    # strongly explained by the text (the Fatiha's 1:1 is, so it is skipped)
+    best_sim = {}
+    for e, a in pairs:
+        s = sim(exp_words[e], got[a])
+        if s > best_sim.get(a, 0.0):
+            best_sim[a] = s
     basm_at = []
     i = 0
     while i < n_asr:
         if is_basmalah(got, i):
-            matched = any(e2a.get(e) in range(i, i + 4) for e in range(len(exp_words)))
-            if not matched:
+            strong = any(best_sim.get(k, 0.0) >= 0.8 for k in range(i, i + 4))
+            if not strong:
                 basm_at.append(i)
             i += 4
         else:
@@ -266,3 +276,71 @@ def env_at(env, hop, t):
     if i < 0 or i >= len(env):
         return -120.0
     return float(env[i])
+
+
+def align_banded(exp, got, band=400, gap=-0.9, thresh=0.55):
+    """Same objective as align() but only fills a diagonal band (|i-j| <= band).
+    Falls back to full align() if the optimal path touches the band edge."""
+    n, m = len(exp), len(got)
+    if abs(n - m) > band:
+        band = abs(n - m) + 50
+    NEG = -1e9
+    W = 2 * band + 1
+    dp = np.full((n + 1, W), NEG, dtype=np.float32)
+    ptr = np.zeros((n + 1, W), dtype=np.int8)
+
+    def col(i, j):  # j -> index in row i
+        return j - i + band
+
+    dp[0, col(0, 0)] = 0.0
+    for j in range(1, min(m, band) + 1):
+        c = col(0, j)
+        if 0 <= c < W:
+            dp[0, c] = dp[0, c - 1] + gap if c > 0 else NEG
+            ptr[0, c] = 2
+    for i in range(1, n + 1):
+        c0 = col(i, i)
+        if 0 <= c0 < W:
+            prev = dp[i - 1, col(i - 1, i - 1)] if 0 <= col(i - 1, i - 1) < W else NEG
+            dp[i, c0] = prev + gap
+            ptr[i, c0] = 1
+        a = exp[i - 1]
+        lo = max(1, i - band); hi = min(m, i + band)
+        for j in range(lo, hi + 1):
+            c = col(i, j)
+            r = sim(a, got[j - 1])
+            s = 1.2 * r if r >= thresh else -0.6
+            best = NEG; p = 0
+            cd = col(i - 1, j - 1)
+            if 0 <= cd < W and dp[i - 1, cd] > NEG / 2:
+                best = dp[i - 1, cd] + s
+            cu = col(i - 1, j)
+            if 0 <= cu < W and dp[i - 1, cu] > NEG / 2 and dp[i - 1, cu] + gap > best:
+                best = dp[i - 1, cu] + gap; p = 1
+            cl = col(i, j - 1)
+            if 0 <= cl < W and dp[i, cl] > NEG / 2 and dp[i, cl] + gap > best:
+                best = dp[i, cl] + gap; p = 2
+            dp[i, c] = best
+            ptr[i, c] = p
+    # traceback; detect band-edge contact
+    pairs = []
+    i, j = n, m
+    edge = False
+    while i > 0 or j > 0:
+        c = col(i, j)
+        if not (0 <= c < W):
+            edge = True
+            break
+        p = ptr[i, c]
+        if i > 0 and j > 0 and p == 0:
+            if sim(exp[i - 1], got[j - 1]) >= thresh:
+                pairs.append((i - 1, j - 1))
+            i -= 1; j -= 1
+        elif i > 0 and (p == 1 or j == 0):
+            i -= 1
+        else:
+            j -= 1
+    if edge:
+        return align(exp, got, gap=gap, thresh=thresh)
+    pairs.reverse()
+    return pairs

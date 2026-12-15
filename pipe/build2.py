@@ -7,7 +7,7 @@
 import argparse, json, os, subprocess, sys
 import numpy as np
 sys.path.insert(0, "/downloads/pipe")
-from pipe import asr_words, align, build_units, decode, envelope, gap_cut2, env_at, norm_ar
+from pipe import asr_words, align, align_banded, build_units, decode, envelope, gap_cut2, env_at, norm_ar
 from qdata import Quran
 from build import (write_wav, normalize_wav, encode_target, clipped_samples)
 
@@ -76,7 +76,20 @@ def main():
             for w in q.ayah_words(ai):
                 n = norm_ar(w)
                 if n: exp.append(n); owner.append(ai)
-        pairs = align(exp, [w["norm"] for w in gwords])
+        # page-chunked alignment: each master page against the text words of that
+        # mushaf page (fast, bounded, and robust to small page-break differences)
+        first_w = q.A[ayahs[0]]
+        pairs = []
+        gi = 0
+        for p in pages:
+            e0, e1 = q.page_words(p)
+            a0 = max(0, e0 - first_w); a1 = min(len(exp), e1 - first_w)
+            chunk_exp = exp[a0:a1]
+            chunk_got = [w["norm"] for w in streams[p]["words"]]
+            if chunk_exp and chunk_got:
+                for e, a_i in align(chunk_exp, chunk_got):
+                    pairs.append((a0 + e, gi + a_i))
+            gi += len(chunk_got)
         matched = {}
         for e, a_i in pairs: matched[owner[e]] = matched.get(owner[e], 0) + 1
         cov = {q.ayah_key(ai): (matched.get(ai, 0), len(q.ayah_words(ai))) for ai in ayahs}
@@ -93,6 +106,15 @@ def main():
             cuts.append(gap_cut2(env, hop, gwords[units[k-1]["i1"]]["end"], gwords[units[k]["i0"]]["start"]))
         cuts.append(total)
         os.makedirs(args.out, exist_ok=True)
+        jpath = os.path.join(args.out, "manifest-%03d.jsonl" % s)
+        done = {}
+        if os.path.exists(jpath):
+            for line in open(jpath):
+                line = line.strip()
+                if not line: continue
+                try:
+                    r = json.loads(line); done[r["key"]] = r
+                except Exception: pass
         report = {"surah": s, "pages": pages, "total_audio": round(total, 2),
                   "page_spans": {str(p): [round(offs[p],3), round(offs[p]+streams[p]["duration"]-ov[p],3)] for p in pages},
 
@@ -100,6 +122,8 @@ def main():
         for k, u in enumerate(units):
             key = u.get("key")
             if key not in keys: continue
+            if key in done and os.path.exists(os.path.join(args.out, key + ".mp3")):
+                report["files"].append(done[key]); continue
             t0, t1 = cuts[k], cuts[k+1]
             removed = []
             if key == last_key:
@@ -140,6 +164,7 @@ def main():
             if removed: rec["removed"] = removed
             os.remove(wav); os.remove(wavn)
             report["files"].append(rec)
+            with open(jpath, "a") as jf: jf.write(json.dumps(rec, ensure_ascii=False) + "\n")
             print("%-8s %7.2f-%-7.2f %5.2fs I=%6.1f TP=%5.1f clip=%d %s" % (
                 key, t0, t1, t1-t0, m["lufs"], m["tp"], rec["clip"],
                 ("REMOVED %s" % removed) if removed else ""), flush=True)
