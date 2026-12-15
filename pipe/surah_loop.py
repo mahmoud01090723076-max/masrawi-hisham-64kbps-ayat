@@ -48,6 +48,8 @@ for s in range(2,115):
     out='%s/out/%03d'%(STATE,s)
     gpath=out+'/gates-%03d.json'%s
     if os.path.exists(gpath) and json.load(open(gpath)).get('pass'):
+        if not os.path.exists('%s/%03d001.mp3' % (REPO, s)):
+            push(s, out)      # gate passed but never uploaded
         log(s=s,ev='already_pass'); continue
     pages=pages_of(s)
     while not ready(pages):
