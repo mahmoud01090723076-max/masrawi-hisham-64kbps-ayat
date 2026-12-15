@@ -37,7 +37,18 @@ def push(s,out):
     rc,o=sh('cd %s && git ls-remote origin main'%REPO)
     log(s=s,ev='pushed',files=len(files),remote=o.split()[0][:8] if o.strip() else '?')
     return True
-def upgrade(s,pages):
+def upgrade(s,pages,keys=None):
+    # upgrade only the pages that hold the failing ayahs, not the whole surah
+    if keys:
+        import sys as _s
+        _s.path.insert(0,'/downloads/pipe')
+        from qdata import Quran as _Q
+        q=_Q(); need=set()
+        for k in keys:
+            ai=[a for a in q.ayahs_of_surah(s) if q.ayah_key(a)==k]
+            if ai:
+                p0,p1=q.pages_of_ayah(ai[0]); need.update(range(p0,p1+1))
+        if need: pages=sorted(need)
     m=STATE+'/upgraded-%03d.json'%s
     if os.path.exists(m): return False
     # one whisper model at a time: the box has ~2 GB and two models + build OOMs
@@ -85,7 +96,8 @@ for s in range(2,115):
                     or any((f.get('self') or 0) < 0.35 for f in flags))
             if not hard:
                 break
-            if not upgrade(s, pages):
+            bad = [f["key"] for f in (g.get("sim_flags") or [])] + list(g.get("missing") or [])
+            if not upgrade(s, pages, bad):
                 break
     if os.path.exists(gpath) and json.load(open(gpath)).get('pass'):
         push(s, out)

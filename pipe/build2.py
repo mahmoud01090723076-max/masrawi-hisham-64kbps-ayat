@@ -199,6 +199,18 @@ def main():
         for e, a_i in pairs: matched[owner[e]] = matched.get(owner[e], 0) + 1
         cov = {q.ayah_key(ai): (matched.get(ai, 0), len(q.ayah_words(ai))) for ai in ayahs}
         units = build_units(q, ayahs, gasr, pairs, exp, owner)
+        # A unit whose ASR span is far shorter than its text (merged ASR, e.g.
+        # the muqatta'at "طه" heard as one word "طاها") gets its cuts pinned to
+        # its own ASR word span, so the pause search cannot land inside the
+        # neighbouring word (it did: طه lost 1.5s to the basmalah file).
+        from collections import Counter as _C
+        _need = _C(owner)
+        pin = {}
+        for _k, _u in enumerate(units):
+            if _u["kind"] != "ayah": continue
+            _n = _need.get(_u["ayah"], 0); _sp = _u["i1"] - _u["i0"] + 1
+            if _n and _sp <= 0.5 * _n:
+                pin[_k] = (gwords[_u["i0"]]["start"], gwords[_u["i1"]]["end"])
         last_match = {}
         for e, a_i in pairs: last_match[owner[e]] = max(last_match.get(owner[e], -1), a_i)
         envs = []
@@ -208,7 +220,14 @@ def main():
         env = np.concatenate(envs); hop = 0.01
         cuts = [0.0]
         for k in range(1, len(units)):
-            cuts.append(gap_cut2(env, hop, gwords[units[k-1]["i1"]]["end"], gwords[units[k]["i0"]]["start"]))
+            if k in pin:
+                c = pin[k][0]
+            elif (k - 1) in pin:
+                c = pin[k - 1][1]
+            else:
+                c = gap_cut2(env, hop, gwords[units[k-1]["i1"]]["end"], gwords[units[k]["i0"]]["start"])
+            c = min(max(c, cuts[-1] + 0.02), total)
+            cuts.append(c)
         cuts.append(total)
         os.makedirs(args.out, exist_ok=True)
         jpath = os.path.join(args.out, "manifest-%03d.jsonl" % s)

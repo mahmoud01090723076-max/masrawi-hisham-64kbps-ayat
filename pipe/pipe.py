@@ -194,6 +194,20 @@ def build_units(q, ayah_indices, asr, pairs, exp_words=None, exp_owner=None):
     units.sort(key=lambda u: u["i0"])
     if units:
         units[0]["i0"] = 0          # first unit owns the audio before its first word
+    # a unit whose ASR span is far shorter than its text (garbled or merged ASR,
+    # e.g. "طاها" heard as one word) takes the whole gap between its neighbours
+    from collections import Counter
+    need_by_ayah = Counter(exp_owner)
+    for k, u in enumerate(units):
+        if u["kind"] != "ayah":
+            continue
+        need = need_by_ayah.get(u["ayah"], 0)
+        span = u["i1"] - u["i0"] + 1
+        if need and span <= 0.5 * need:
+            lo = units[k-1]["i1"] + 1 if k > 0 else 0
+            hi = units[k+1]["i0"] - 1 if k + 1 < len(units) else n_asr - 1
+            if hi >= lo:
+                u["i0"] = lo; u["i1"] = hi
     return units
 
 

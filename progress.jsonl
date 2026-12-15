@@ -176,3 +176,88 @@
 {"s": 16, "ev": "already_pass", "ts": "18:41:23"}
 {"s": 17, "ev": "already_pass", "ts": "18:41:23"}
 {"s": 18, "ev": "already_pass", "ts": "18:41:23"}
+{"s": 19, "ev": "gate", "attempt": 1, "pass_": false, "cov": 0.939, "miss": 0, "flags": 1, "span": 0.0, "ts": "18:45:03"}
+{"s": 19, "ev": "gate", "attempt": 2, "pass_": false, "cov": 0.939, "miss": 0, "flags": 1, "span": 0.0, "ts": "18:48:38"}
+{"s": 19, "ev": "wait_asr_before_upgrade", "ts": "18:48:38"}
+{"s": 19, "ev": "wait_asr_before_upgrade", "ts": "18:49:38"}
+{"s": 19, "ev": "wait_asr_before_upgrade", "ts": "18:50:38"}
+{"s": 19, "ev": "wait_asr_before_upgrade", "ts": "18:51:38"}
+{"s": 19, "ev": "wait_asr_before_upgrade", "ts": "18:52:38"}
+{"s": 19, "ev": "wait_asr_before_upgrade", "ts": "18:53:38"}
+{"s": 19, "ev": "wait_asr_before_upgrade", "ts": "18:54:38"}
+{"s": 19, "ev": "wait_asr_before_upgrade", "ts": "18:55:38"}
+{"s": 19, "ev": "upgrade_small", "ts": "18:56:38"}
+{"s": 19, "ev": "gate", "attempt": 3, "pass_": true, "cov": 0.949, "miss": 0, "flags": 0, "span": 0.0, "ts": "19:06:45"}
+{"s": 19, "ev": "pushed", "files": 102, "remote": "7c134aa0", "ts": "19:06:52"}
+{"s": 20, "ev": "gate", "attempt": 1, "pass_": false, "cov": 0.941, "miss": 0, "flags": 1, "span": 0.0, "ts": "19:08:11"}
+{"s": 20, "ev": "gate", "attempt": 2, "pass_": false, "cov": 0.97, "miss": 0, "flags": 1, "span": 0.0, "ts": "19:10:03"}
+{"s": 20, "ev": "upgrade_small", "ts": "19:10:03"}
+{"s": 2, "ev": "already_pass", "ts": "19:18:43"}
+{"s": 3, "ev": "already_pass", "ts": "19:18:43"}
+{"s": 4, "ev": "already_pass", "ts": "19:18:43"}
+{"s": 5, "ev": "already_pass", "ts": "19:18:43"}
+{"s": 6, "ev": "already_pass", "ts": "19:18:43"}
+{"s": 7, "ev": "already_pass", "ts": "19:18:43"}
+{"s": 8, "ev": "already_pass", "ts": "19:18:43"}
+{"s": 9, "ev": "already_pass", "ts": "19:18:43"}
+{"s": 10, "ev": "already_pass", "ts": "19:18:43"}
+{"s": 11, "ev": "already_pass", "ts": "19:18:43"}
+{"s": 12, "ev": "already_pass", "ts": "19:18:43"}
+{"s": 13, "ev": "already_pass", "ts": "19:18:43"}
+{"s": 14, "ev": "already_pass", "ts": "19:18:43"}
+{"s": 15, "ev": "already_pass", "ts": "19:18:43"}
+{"s": 16, "ev": "already_pass", "ts": "19:18:43"}
+{"s": 17, "ev": "already_pass", "ts": "19:18:43"}
+{"s": 18, "ev": "already_pass", "ts": "19:18:43"}
+{"s": 19, "ev": "already_pass", "ts": "19:18:43"}
+{"s": 2, "ev": "already_pass", "ts": "00:03:19"}
+{"s": 3, "ev": "already_pass", "ts": "00:03:19"}
+{"s": 4, "ev": "already_pass", "ts": "00:03:19"}
+{"s": 5, "ev": "already_pass", "ts": "00:03:19"}
+{"s": 6, "ev": "already_pass", "ts": "00:03:19"}
+{"s": 7, "ev": "already_pass", "ts": "00:03:19"}
+{"s": 8, "ev": "already_pass", "ts": "00:03:19"}
+{"s": 9, "ev": "already_pass", "ts": "00:03:19"}
+{"s": 10, "ev": "already_pass", "ts": "00:03:19"}
+{"s": 11, "ev": "already_pass", "ts": "00:03:19"}
+{"s": 12, "ev": "already_pass", "ts": "00:03:19"}
+{"s": 13, "ev": "already_pass", "ts": "00:03:19"}
+{"s": 14, "ev": "already_pass", "ts": "00:03:19"}
+{"s": 15, "ev": "already_pass", "ts": "00:03:19"}
+{"s": 16, "ev": "already_pass", "ts": "00:03:19"}
+{"s": 17, "ev": "already_pass", "ts": "00:03:19"}
+{"s": 18, "ev": "already_pass", "ts": "00:03:19"}
+{"s": 19, "ev": "already_pass", "ts": "00:03:19"}
+{"s": 20, "ev": "gate", "attempt": 1, "pass_": false, "cov": 0.97, "miss": 0, "flags": 1, "span": 0.0, "ts": "00:04:38"}
+{"s": 20, "ev": "gate", "attempt": 2, "pass_": false, "cov": 0.97, "miss": 0, "flags": 1, "span": 0.0, "ts": "00:05:57"}
+{"s": 20, "ev": "upgrade_small", "ts": "00:05:57"}
+{"s": 20, "ev": "gate", "attempt": 3, "pass_": false, "cov": 0.978, "miss": 0, "flags": 1, "span": 0.0, "ts": "00:07:54"}
+{"s": 20, "ev": "NEEDS_REVIEW", "ts": "00:07:54"}
+{"s": 21, "ev": "gate", "attempt": 1, "pass_": true, "cov": 0.964, "miss": 0, "flags": 0, "span": 0.0, "ts": "00:08:58"}
+{"s": 21, "ev": "pushed", "files": 116, "remote": "11835724", "ts": "00:09:05"}
+{"s": 22, "ev": "gate", "attempt": 1, "pass_": true, "cov": 1.0, "miss": 0, "flags": 0, "span": 0.0, "ts": "00:10:23"}
+{"s": 22, "ev": "pushed", "files": 82, "remote": "23820f6c", "ts": "00:10:29"}
+{"s": 2, "ev": "already_pass", "ts": "00:13:25"}
+{"s": 3, "ev": "already_pass", "ts": "00:13:25"}
+{"s": 4, "ev": "already_pass", "ts": "00:13:25"}
+{"s": 5, "ev": "already_pass", "ts": "00:13:25"}
+{"s": 6, "ev": "already_pass", "ts": "00:13:25"}
+{"s": 7, "ev": "already_pass", "ts": "00:13:25"}
+{"s": 8, "ev": "already_pass", "ts": "00:13:25"}
+{"s": 9, "ev": "already_pass", "ts": "00:13:25"}
+{"s": 10, "ev": "already_pass", "ts": "00:13:25"}
+{"s": 11, "ev": "already_pass", "ts": "00:13:25"}
+{"s": 12, "ev": "already_pass", "ts": "00:13:25"}
+{"s": 13, "ev": "already_pass", "ts": "00:13:25"}
+{"s": 14, "ev": "already_pass", "ts": "00:13:25"}
+{"s": 15, "ev": "already_pass", "ts": "00:13:25"}
+{"s": 16, "ev": "already_pass", "ts": "00:13:25"}
+{"s": 17, "ev": "already_pass", "ts": "00:13:25"}
+{"s": 18, "ev": "already_pass", "ts": "00:13:25"}
+{"s": 19, "ev": "already_pass", "ts": "00:13:25"}
+{"s": 20, "ev": "pushed", "files": 139, "remote": "33bbf76b", "ts": "00:13:29"}
+{"s": 20, "ev": "already_pass", "ts": "00:13:29"}
+{"s": 21, "ev": "already_pass", "ts": "00:13:29"}
+{"s": 22, "ev": "already_pass", "ts": "00:13:29"}
+{"s": 23, "ev": "gate", "attempt": 1, "pass_": true, "cov": 0.932, "miss": 0, "flags": 0, "span": 0.0, "ts": "00:13:47"}
+{"s": 23, "ev": "pushed", "files": 122, "remote": "89cdc964", "ts": "00:13:51"}
