@@ -52,24 +52,36 @@ for s in range(2,115):
     pages=pages_of(s)
     while not ready(pages):
         time.sleep(30)
-    while sh('pgrep -f "build2.py --surahs"')[0] == 0:
+    while sh("pgrep -f 'build2[.]py --surahs' > /dev/null")[0] == 0:
         log(s=s,ev='wait_other_build'); time.sleep(30)
     os.makedirs(out,exist_ok=True)
     sh('python3 /downloads/pipe/ovl.py > /dev/null 2>&1')
-    for attempt in (1,2):
-        rc,o=sh('cd /downloads && python3 /downloads/pipe/build2.py --surahs %d --out %s --force'%(s,out))
-        if rc: log(s=s,ev='build_fail',out=o[-400:]); break
-        rc,o=sh('cd /downloads && python3 /downloads/pipe/gates.py --manifest %s/manifest-%03d.json --out %s --dir %s'%(out,s,gpath,out))
-        g=json.load(open(gpath)) if os.path.exists(gpath) else {}
-        log(s=s,ev='gate',attempt=attempt,pass_=g.get('pass'),cov=g.get('coverage_pct'),miss=len(g.get('missing',[])),flags=len(g.get('sim_flags',[])),span=g.get('span_diff'))
-        hard = (bool(g.get('missing')) or (g.get('coverage_pct') or 0)<0.85
-                or bool(g.get('bad_levels')) or bool(g.get('bad_size'))
-                or not g.get('span_pass') or len(g.get('sim_flags') or [])>2)
-        if g.get('pass'): break
-        if attempt==1 and hard and not upgrade(s,pages): break
-        if not hard: break
+    for attempt in (1, 2, 3):
+        if attempt == 1 and os.path.exists(gpath):
+            sh('rm -f %s/manifest-%03d.jsonl' % (out, s))   # stale partial build
+        if attempt > 1:
+            sh('rm -f %s/manifest-%03d.jsonl' % (out, s))
+        rc, o = sh('cd /downloads && python3 /downloads/pipe/build2.py --surahs %d --out %s --force' % (s, out))
+        if rc:
+            log(s=s, ev='build_fail', attempt=attempt, out=o[-400:]); break
+        rc, o = sh('cd /downloads && python3 /downloads/pipe/gates.py --manifest %s/manifest-%03d.json --out %s --dir %s' % (out, s, gpath, out))
+        g = json.load(open(gpath)) if os.path.exists(gpath) else {}
+        log(s=s, ev='gate', attempt=attempt, pass_=g.get('pass'), cov=g.get('coverage_pct'),
+            miss=len(g.get('missing', [])), flags=len(g.get('sim_flags', [])), span=g.get('span_diff'))
+        if g.get('pass'):
+            break
+        if attempt == 1:
+            continue
+        if attempt == 2:
+            hard = (bool(g.get('missing')) or (g.get('coverage_pct') or 0) < 0.85
+                    or bool(g.get('bad_levels')) or bool(g.get('bad_size'))
+                    or not g.get('span_pass') or len(g.get('sim_flags') or []) > 2)
+            if not hard:
+                break
+            if not upgrade(s, pages):
+                break
     if os.path.exists(gpath) and json.load(open(gpath)).get('pass'):
-        push(s,out)
+        push(s, out)
     else:
-        log(s=s,ev='NEEDS_REVIEW')
+        log(s=s, ev='NEEDS_REVIEW')
 print('LOOP DONE',flush=True)

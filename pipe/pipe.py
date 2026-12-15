@@ -149,78 +149,51 @@ def align(exp, got, gap=-0.9, thresh=0.55):
 
 
 # ---------------------------------------------------------------- units
-def build_units(q, ayah_indices, asr, pairs):
-    """Group ASR words into recitation units (basmalah + one unit per ayah).
+def build_units(q, ayah_indices, asr, pairs, exp_words=None, exp_owner=None):
+    """Group ASR words into recitation units: one per ayah, plus a basmalah
+    unit (key NNN000) wherever the reciter reads the basmalah at a surah start.
 
-    Returns list of dicts: {kind: 'ayah'|'basmalah', key, ayah, i0, i1}
-    where i0/i1 are inclusive ASR word indices.
-    """
+    A surah boundary is detected structurally: consecutive matched ayahs that
+    belong to different surahs, with unmatched ASR words between them. Those
+    words are the basmalah (the mushaf text has no basmalah token)."""
     got = [w["norm"] for w in asr["words"]]
     n_asr = len(got)
-    exp_words, exp_owner = [], []
-    for ai in ayah_indices:
-        for w in q.ayah_words(ai):
-            exp_words.append(norm_ar(w))
-            exp_owner.append(ai)
-    # map expected word -> asr index
-    e2a = {}
+    if exp_words is None or exp_owner is None:
+        exp_words, exp_owner = [], []
+        for ai in ayah_indices:
+            for w in q.ayah_words(ai):
+                n = norm_ar(w)
+                if n:
+                    exp_words.append(n); exp_owner.append(ai)
+    mm = {}
+    matched_asr = set()
     for e, a in pairs:
-        e2a[e] = a
-    # basmalah runs in ASR: a run of the four basmalah words that is not
-    # strongly explained by the text (the Fatiha's 1:1 is, so it is skipped)
-    best_sim = {}
-    for e, a in pairs:
-        s = sim(exp_words[e], got[a])
-        if s > best_sim.get(a, 0.0):
-            best_sim[a] = s
-    basm_at = []
-    i = 0
-    while i < n_asr:
-        if is_basmalah(got, i):
-            strong = any(best_sim.get(k, 0.0) >= 0.8 for k in range(i, i + 4))
-            if not strong:
-                basm_at.append(i)
-            i += 4
-        else:
-            i += 1
-    # assign each ASR word to a unit
-    ayah_of_asr = [None] * n_asr
-    for e, a in pairs:
-        ayah_of_asr[a] = exp_owner[e]
-    # fill unmatched ASR words: forward-fill from previous assigned, then
-    # back-fill the leading ones
-    last = None
-    for k in range(n_asr):
-        if ayah_of_asr[k] is not None:
-            last = ayah_of_asr[k]
-        elif last is not None:
-            ayah_of_asr[k] = last
-    first = next((v for v in ayah_of_asr if v is not None), None)
-    for k in range(n_asr):
-        if ayah_of_asr[k] is None:
-            ayah_of_asr[k] = first
-        else:
-            break
+        mm.setdefault(exp_owner[e], []).append(a)
+        matched_asr.add(a)
     units = []
-    for b in basm_at:
-        # basmalah belongs to the surah whose ayah 1 follows it
-        nxt = None
-        for k in range(b + 4, n_asr):
-            if ayah_of_asr[k] is not None:
-                nxt = ayah_of_asr[k]
-                break
-        units.append({"kind": "basmalah", "ayah": nxt, "i0": b, "i1": b + 3})
+    prev_unit = None
+    prev_ayah = None
     for ai in ayah_indices:
-        idx = [k for k in range(n_asr) if ayah_of_asr[k] == ai
-               and not any(b <= k < b + 4 for b in basm_at)]
-        if idx:
-            units.append({"kind": "ayah", "ayah": ai, "i0": idx[0], "i1": idx[-1]})
+        if ai not in mm:
+            continue
+        i0 = min(mm[ai]); i1 = max(mm[ai])
+        surah = int(q.ayah_key(ai)[:3])
+        if prev_ayah is not None:
+            ps = int(q.ayah_key(prev_ayah)[:3])
+            if surah != ps:
+                lo = max(mm[prev_ayah]); hi = i0
+                betw = [k for k in range(lo + 1, hi) if k not in matched_asr]
+                if 2 <= len(betw) <= 9:
+                    units.append({"kind": "basmalah", "ayah": ai, "key": "%03d000" % surah,
+                                  "i0": min(betw), "i1": max(betw)})
+            elif prev_unit is not None and i0 - 1 >= prev_unit["i1"]:
+                prev_unit["i1"] = i0 - 1        # unmatched words stay with the earlier ayah
+        u = {"kind": "ayah", "ayah": ai, "key": q.ayah_key(ai), "i0": i0, "i1": i1}
+        units.append(u)
+        prev_unit = u; prev_ayah = ai
     units.sort(key=lambda u: u["i0"])
-    for u in units:
-        if u["kind"] == "basmalah" and u["ayah"] is not None:
-            u["key"] = "%03d000" % (int(q.ayah_key(u["ayah"])[:3]))
-        elif u["kind"] == "ayah":
-            u["key"] = q.ayah_key(u["ayah"])
+    if units:
+        units[0]["i0"] = 0          # first unit owns the audio before its first word
     return units
 
 
@@ -237,9 +210,15 @@ def unit_bounds(units, asr, env, hop, page_dur):
 
 
 
-def gap_cut2(env, hop, t_end_last, t_start_next, min_run_ms=60, rel_db=4.0, floor_db=-30.0):
-    """Cut at the centre of the longest quiet run, searching outward if needed."""
-    cands = []
+def gap_cut2(env, hop, t_end_last, t_start_next, min_run_ms=60, rel_db=4.0, floor_db=-22.0):
+    """Cut inside the pause between two words.
+
+    Windows tried in order: [end-0.25, next+0.60], [end-0.45, next+1.60],
+    [end-0.60, next+3.00]. In each, quiet = frames <= (window min + rel_db) and
+    run length >= min_run_ms; the cut is the centre of the longest quiet run.
+    The first candidate whose energy <= floor_db wins; otherwise the deepest
+    frame of the FIRST window is used (never a different word's pause)."""
+    first = None
     for a_off, b_off in ((-0.25, 0.60), (-0.45, 1.60), (-0.60, 3.00)):
         a = max(0.0, t_end_last + a_off); b = max(a + 0.05, t_start_next + b_off)
         i0 = max(0, int(a / hop)); i1 = min(len(env), int(np.ceil(b / hop)))
@@ -259,15 +238,17 @@ def gap_cut2(env, hop, t_end_last, t_start_next, min_run_ms=60, rel_db=4.0, floo
                 i += 1
         need = max(1, int(round(min_run_ms / 1000.0 / hop)))
         runs = [r for r in runs if r[1] - r[0] >= need]
+        if first is None:
+            first = (i0, seg)
         if not runs:
             continue
         r = max(runs, key=lambda r: r[1] - r[0])
         cut = (i0 + (r[0] + r[1]) / 2.0) * hop
-        cands.append(cut)
         if env_at(env, hop, cut) <= floor_db:
             return cut
-    if cands:
-        return min(cands, key=lambda c: env_at(env, hop, c))
+    if first is not None:
+        i0, seg = first
+        return (i0 + int(np.argmin(seg))) * hop
     return max(0.0, t_start_next - 0.025)
 
 
@@ -344,3 +325,57 @@ def align_banded(exp, got, band=400, gap=-0.9, thresh=0.55):
         return align(exp, got, gap=gap, thresh=thresh)
     pairs.reverse()
     return pairs
+
+
+_GAP_MODEL = None
+
+
+def _gap_model():
+    global _GAP_MODEL
+    if _GAP_MODEL is None:
+        from faster_whisper import WhisperModel
+        _GAP_MODEL = WhisperModel("small", device="cpu", compute_type="int8",
+                                  cpu_threads=1, download_root="/tmp/models")
+    return _GAP_MODEL
+
+
+def find_gaps(a, min_gap=6.0):
+    prev = 0.0
+    gaps = []
+    for w in a["words"]:
+        if w["start"] - prev >= min_gap:
+            gaps.append((round(prev, 2), round(w["start"], 2)))
+        prev = max(prev, w["end"])
+    if a["duration"] - prev >= min_gap:
+        gaps.append((round(prev, 2), round(a["duration"], 2)))
+    return gaps
+
+
+def patch_gaps(a, mp3, min_gap=6.0):
+    """Re-transcribe stretches the first ASR pass left empty (it drops audio)."""
+    gaps = find_gaps(a, min_gap)
+    if not gaps:
+        return a, []
+    m = _gap_model()
+    new = []
+    for (t0, t1) in gaps:
+        tmp = "/tmp/gap_%s.wav" % abs(hash((mp3, t0, t1)))
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(t0), "-to", str(t1),
+                        "-i", mp3, "-ar", "16000", "-ac", "1", tmp], check=True)
+        segs, _info = m.transcribe(tmp, language="ar", word_timestamps=True, beam_size=5,
+                                   vad_filter=False, condition_on_previous_text=False)
+        got = []
+        for sg in segs:
+            for w in (sg.words or []):
+                n = norm_ar(w.word.strip())
+                if n:
+                    got.append({"start": round(w.start + t0, 3), "end": round(w.end + t0, 3),
+                                "text": w.word.strip(), "norm": n})
+        if len(got) >= 2:
+            new += got
+        os.remove(tmp)
+    if new:
+        a = dict(a)
+        a["words"] = sorted(a["words"] + new, key=lambda w: w["start"])
+        a["patched_gaps"] = len(gaps)
+    return a, gaps

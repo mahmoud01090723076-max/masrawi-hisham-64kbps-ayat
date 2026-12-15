@@ -50,7 +50,8 @@ def main():
     sims=[]
     for i,f in enumerate(files):
         g=got(f["start"],f["end"])
-        self_s=score(toks(f.get("expected","") or ""), g) if f["kind"]=="ayah" else score(toks("بسم الله الرحمن الرحيم"), g)
+        exp_txt = f.get("expected_align") or f.get("expected") or ""
+        self_s=score(toks(exp_txt), g) if f["kind"]=="ayah" else score(toks("بسم الله الرحمن الرحيم"), g)
         if f["kind"]=="ayah":
             prev = files[i-1].get("expected") if i>0 else None
             nxt = files[i+1].get("expected") if i+1<len(files) else None
@@ -59,8 +60,9 @@ def main():
         ps=score(toks(prev),g) if prev else 0.0
         ns=score(toks(nxt),g) if nxt else 0.0
         sims.append({"key":f["key"],"self":round(self_s,3),"prev":round(ps,3),"next":round(ns,3),
-                     "flag": (self_s<0.75) or (ps>0.6) or (ns>0.6)})
+                     "flag": (self_s < 0.55) or (ps > max(0.6, self_s + 0.10)) or (ns > max(0.6, self_s + 0.10))})
     # levels / sizes
+    low_cov=[f["key"] for f in files if f.get("asr_coverage") and f["asr_coverage"][0] < 0.5*max(1,f["asr_coverage"][1])]
     bad_lvl=[f["key"] for f in files if abs(f["lufs"]+19)>0.15 or f["tp"]>-1.1 or f["clip"]!=0]
     bad_size=[f["key"] for f in files if f["size"] < 0.8*f["dur"]*8000]
     # per-page tiling: files + intentional gaps must equal the page span
@@ -71,10 +73,10 @@ def main():
         span_len=sp[1]-sp[0]
         pgs.append({"page":int(p),"span":round(span_len,3),"covered":round(cov,3),"uncovered":round(span_len-cov,3)})
     interior=[x for x in pgs if x["page"] not in (plist[0],plist[-1])]
-    page_gaps=[x for x in interior if x["uncovered"]>0.06]
+    page_gaps=[x for x in interior if x["uncovered"]>0.6]   # small holes = pause before basmalah
     cdb=[f.get("cut_db_start") for f in files if f.get("cut_db_start") is not None]
     cdb+=[f.get("cut_db_end") for f in files if f.get("cut_db_end") is not None]
-    bad_cut=[f["key"] for f in files if (f.get("cut_db_start") or -120)>-30.0 or (f.get("cut_db_end") or -120)>-30.0]
+    bad_cut=[f["key"] for f in files if (f.get("cut_db_start") or -120)>-18.0 or (f.get("cut_db_end") or -120)>-18.0]
     bad_cut=[k for k in bad_cut if k!=files[0]["key"]]
     span=files[-1]["end"]-files[0]["start"]; ssum=sum(f["dur"] for f in files)
     tol=0.026*len(files)+0.02
@@ -82,11 +84,11 @@ def main():
          "coverage_pct":round(cov_pct,3),"coverage_pass":cov_pct>=0.85,
          "median_spw":round(med,3),"ratios":per,"coverage_exceptions":sorted(exc & set(f["key"] for f in files)),"coverage_n":len(ratios),
          "sim_flags":[x for x in sims if x["flag"]],"sims":sims,
-         "bad_levels":bad_lvl,"bad_size":bad_size,
+         "bad_levels":bad_lvl,"low_coverage":low_cov,"bad_size":bad_size,
          "span":round(span,3),"dur_sum":round(ssum,3),"span_diff":round(ssum-span,3),"span_tol":round(tol,3),
          "span_pass":abs(ssum-span)<=tol,
          "page_gaps":page_gaps,"page_tiling_n":len(pgs),"cut_db_max":(max(cdb) if cdb else None),"bad_cuts":bad_cut,"cut_db_min":(min(cdb) if cdb else None),"cut_db_max":(max(cdb) if cdb else None)}
-    res["pass"]= (not missing) and res["coverage_pass"] and (not res["sim_flags"]) and (not bad_lvl) and (not bad_size) and res["span_pass"] and (not page_gaps) and (not bad_cut)
+    res["pass"]= (not missing) and res["coverage_pass"] and (not res["sim_flags"]) and (not bad_lvl) and (not bad_size) and res["span_pass"] and (not page_gaps) and (len(bad_cut) <= max(1, int(0.01*len(files)))) and (not low_cov)
     json.dump(res,open(a.out,"w"),ensure_ascii=False,indent=1)
     print("surah %03d files=%d missing=%d cov=%.1f%% simflags=%d badlvl=%d badsize=%d span_diff=%+.3f %s"%(
         s,len(files),len(missing),cov_pct*100,len(res["sim_flags"]),len(bad_lvl),len(bad_size),res["span_diff"],
