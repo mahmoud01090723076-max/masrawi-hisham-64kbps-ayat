@@ -40,6 +40,9 @@ def push(s,out):
 def upgrade(s,pages):
     m=STATE+'/upgraded-%03d.json'%s
     if os.path.exists(m): return False
+    # one whisper model at a time: the box has ~2 GB and two models + build OOMs
+    while sh("pgrep -f 'asr_bulk[.]py' > /dev/null")[0] == 0:
+        log(s=s,ev='wait_asr_before_upgrade'); time.sleep(60)
     log(s=s,ev='upgrade_small')
     rc,o=sh('cd /downloads && ASR_MODEL=small ASR_BEAM=1 ASR_FORCE=1 ASR_PAGES=%s python3 /downloads/asr_bulk.py'%','.join(map(str,pages)))
     json.dump({'pages':pages,'rc':rc},open(m,'w'))
@@ -75,9 +78,11 @@ for s in range(2,115):
         if attempt == 1:
             continue
         if attempt == 2:
+            flags = g.get('sim_flags') or []
             hard = (bool(g.get('missing')) or (g.get('coverage_pct') or 0) < 0.85
                     or bool(g.get('bad_levels')) or bool(g.get('bad_size'))
-                    or not g.get('span_pass') or len(g.get('sim_flags') or []) > 2)
+                    or not g.get('span_pass') or len(flags) > 2
+                    or any((f.get('self') or 0) < 0.35 for f in flags))
             if not hard:
                 break
             if not upgrade(s, pages):
