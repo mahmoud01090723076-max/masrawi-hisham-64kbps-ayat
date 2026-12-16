@@ -10,17 +10,17 @@
  "ratios": [
   {
    "key": "045001",
-   "dur": 9.03,
+   "dur": 3.55,
    "words": 1,
-   "spw": 9.03,
-   "ratio": 5.56
+   "spw": 3.55,
+   "ratio": 2.186
   },
   {
    "key": "045002",
-   "dur": 10.2,
+   "dur": 10.94,
    "words": 6,
-   "spw": 1.7,
-   "ratio": 1.047
+   "spw": 1.823,
+   "ratio": 1.123
   },
   {
    "key": "045003",
@@ -270,21 +270,29 @@
  ],
  "coverage_exceptions": [],
  "coverage_n": 37,
- "sim_flags": [],
+ "sim_flags": [
+  {
+   "key": "045001",
+   "self": 0.0,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": true
+  }
+ ],
  "sims": [
   {
    "key": "045000",
-   "self": 0.519,
+   "self": 0.895,
    "prev": 0.0,
    "next": 0.0,
    "flag": false
   },
   {
    "key": "045001",
-   "self": 1.0,
+   "self": 0.0,
    "prev": 0.0,
-   "next": 0.167,
-   "flag": false
+   "next": 0.0,
+   "flag": true
   },
   {
    "key": "045002",
@@ -542,8 +550,8 @@
  "bad_levels": [],
  "low_coverage": [],
  "bad_size": [],
- "span": 784.55,
- "dur_sum": 784.55,
+ "span": 784.77,
+ "dur_sum": 784.77,
  "span_diff": -0.0,
  "span_tol": 1.008,
  "span_pass": true,
@@ -558,8 +566,11 @@
   }
  ],
  "page_tiling_n": 6,
- "cut_db_max": -16.3,
- "bad_cuts": [],
+ "cut_db_max": -14.8,
+ "bad_cuts": [
+  "045001",
+  "045002"
+ ],
  "cut_db_min": -180.0,
- "pass": true
+ "pass": false
 }
