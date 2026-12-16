@@ -10,10 +10,10 @@
  "ratios": [
   {
    "key": "094001",
-   "dur": 4.4,
+   "dur": 3.91,
    "words": 4,
-   "spw": 1.1,
-   "ratio": 0.878
+   "spw": 0.978,
+   "ratio": 0.781
   },
   {
    "key": "094002",
@@ -71,7 +71,7 @@
  "sims": [
   {
    "key": "094000",
-   "self": 0.889,
+   "self": 0.974,
    "prev": 0.0,
    "next": 0.0,
    "flag": false
@@ -138,8 +138,8 @@
   "094008"
  ],
  "bad_size": [],
- "span": 36.25,
- "dur_sum": 36.25,
+ "span": 36.89,
+ "dur_sum": 36.89,
  "span_diff": 0.0,
  "span_tol": 0.254,
  "span_pass": true,
@@ -149,8 +149,8 @@
   {
    "page": 596,
    "span": 135.289,
-   "covered": 36.25,
-   "uncovered": 99.039
+   "covered": 36.89,
+   "uncovered": 98.399
   },
   {
    "page": 597,
@@ -160,11 +160,12 @@
   }
  ],
  "page_tiling_n": 4,
- "cut_db_max": -14.8,
+ "cut_db_max": -14.3,
  "bad_cuts": [
+  "094001",
   "094005",
   "094006"
  ],
- "cut_db_min": -180.0,
+ "cut_db_min": -35.2,
  "pass": true
 }
