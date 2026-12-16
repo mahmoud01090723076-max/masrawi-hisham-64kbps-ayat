@@ -10,17 +10,17 @@
  "ratios": [
   {
    "key": "069001",
-   "dur": 5.0,
+   "dur": 4.85,
    "words": 1,
-   "spw": 5.0,
-   "ratio": 3.329
+   "spw": 4.85,
+   "ratio": 3.229
   },
   {
    "key": "069002",
-   "dur": 2.15,
+   "dur": 2.3,
    "words": 2,
-   "spw": 1.075,
-   "ratio": 0.716
+   "spw": 1.15,
+   "ratio": 0.766
   },
   {
    "key": "069003",
@@ -769,11 +769,8 @@
   }
  ],
  "page_tiling_n": 5,
- "cut_db_max": -14.8,
- "bad_cuts": [
-  "069001",
-  "069002"
- ],
+ "cut_db_max": -15.1,
+ "bad_cuts": [],
  "cut_db_min": -180.0,
  "pass": true
 }
