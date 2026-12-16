@@ -94,10 +94,10 @@
   },
   {
    "key": "060013",
-   "dur": 18.615,
+   "dur": 19.025,
    "words": 19,
-   "spw": 0.98,
-   "ratio": 0.682
+   "spw": 1.001,
+   "ratio": 0.696
   }
  ],
  "coverage_exceptions": [],
@@ -206,8 +206,8 @@
  "bad_levels": [],
  "low_coverage": [],
  "bad_size": [],
- "span": 532.42,
- "dur_sum": 532.42,
+ "span": 532.83,
+ "dur_sum": 532.83,
  "span_diff": 0.0,
  "span_tol": 0.384,
  "span_pass": true,
@@ -217,12 +217,12 @@
   {
    "page": 551,
    "span": 166.792,
-   "covered": 83.306,
-   "uncovered": 83.486
+   "covered": 83.716,
+   "uncovered": 83.076
   }
  ],
  "page_tiling_n": 5,
- "cut_db_max": -15.7,
+ "cut_db_max": -15.2,
  "bad_cuts": [],
  "cut_db_min": -180.0,
  "pass": true
