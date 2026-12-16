@@ -1,0 +1,158 @@
+{
+ "surah": 102,
+ "n_files": 9,
+ "expected_keys": 9,
+ "missing": [],
+ "extra": [],
+ "coverage_pct": 0.875,
+ "coverage_pass": true,
+ "median_spw": 1.667,
+ "ratios": [
+  {
+   "key": "102001",
+   "dur": 6.03,
+   "words": 2,
+   "spw": 3.015,
+   "ratio": 1.809
+  },
+  {
+   "key": "102002",
+   "dur": 3.92,
+   "words": 3,
+   "spw": 1.307,
+   "ratio": 0.784
+  },
+  {
+   "key": "102003",
+   "dur": 4.29,
+   "words": 3,
+   "spw": 1.43,
+   "ratio": 0.858
+  },
+  {
+   "key": "102004",
+   "dur": 5.94,
+   "words": 4,
+   "spw": 1.485,
+   "ratio": 0.891
+  },
+  {
+   "key": "102005",
+   "dur": 6.505,
+   "words": 5,
+   "spw": 1.301,
+   "ratio": 0.78
+  },
+  {
+   "key": "102006",
+   "dur": 3.625,
+   "words": 2,
+   "spw": 1.812,
+   "ratio": 1.087
+  },
+  {
+   "key": "102007",
+   "dur": 6.67,
+   "words": 4,
+   "spw": 1.667,
+   "ratio": 1.0
+  },
+  {
+   "key": "102008",
+   "dur": 9.88,
+   "words": 5,
+   "spw": 1.976,
+   "ratio": 1.185
+  }
+ ],
+ "coverage_exceptions": [],
+ "coverage_n": 8,
+ "sim_flags": [],
+ "sims": [
+  {
+   "key": "102000",
+   "self": 0.788,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "102001",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.333,
+   "flag": false
+  },
+  {
+   "key": "102002",
+   "self": 1.0,
+   "prev": 0.5,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "102003",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.75,
+   "flag": false
+  },
+  {
+   "key": "102004",
+   "self": 1.0,
+   "prev": 1.0,
+   "next": 0.4,
+   "flag": false
+  },
+  {
+   "key": "102005",
+   "self": 1.0,
+   "prev": 0.5,
+   "next": 0.5,
+   "flag": false
+  },
+  {
+   "key": "102006",
+   "self": 1.0,
+   "prev": 0.2,
+   "next": 0.25,
+   "flag": false
+  },
+  {
+   "key": "102007",
+   "self": 1.0,
+   "prev": 0.5,
+   "next": 0.4,
+   "flag": false
+  },
+  {
+   "key": "102008",
+   "self": 1.0,
+   "prev": 0.5,
+   "next": 0.0,
+   "flag": false
+  }
+ ],
+ "bad_levels": [],
+ "low_coverage": [],
+ "bad_size": [],
+ "span": 48.98,
+ "dur_sum": 48.98,
+ "span_diff": -0.0,
+ "span_tol": 0.254,
+ "span_pass": true,
+ "tail_gap": 0.0,
+ "page_gaps": [
+  {
+   "page": 600,
+   "span": 114.364,
+   "covered": 48.705,
+   "uncovered": 65.659
+  }
+ ],
+ "page_tiling_n": 3,
+ "cut_db_max": -15.7,
+ "bad_cuts": [],
+ "cut_db_min": -180.0,
+ "pass": true
+}
