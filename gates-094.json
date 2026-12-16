@@ -1,0 +1,169 @@
+{
+ "surah": 94,
+ "n_files": 9,
+ "expected_keys": 9,
+ "missing": [],
+ "extra": [],
+ "coverage_pct": 0.875,
+ "coverage_pass": true,
+ "median_spw": 1.293,
+ "ratios": [
+  {
+   "key": "094001",
+   "dur": 4.4,
+   "words": 4,
+   "spw": 1.1,
+   "ratio": 0.851
+  },
+  {
+   "key": "094002",
+   "dur": 4.09,
+   "words": 3,
+   "spw": 1.363,
+   "ratio": 1.054
+  },
+  {
+   "key": "094003",
+   "dur": 5.15,
+   "words": 3,
+   "spw": 1.717,
+   "ratio": 1.328
+  },
+  {
+   "key": "094004",
+   "dur": 3.25,
+   "words": 3,
+   "spw": 1.083,
+   "ratio": 0.838
+  },
+  {
+   "key": "094005",
+   "dur": 4.1,
+   "words": 4,
+   "spw": 1.025,
+   "ratio": 0.793
+  },
+  {
+   "key": "094006",
+   "dur": 4.06,
+   "words": 4,
+   "spw": 1.015,
+   "ratio": 0.785
+  },
+  {
+   "key": "094007",
+   "dur": 3.88,
+   "words": 3,
+   "spw": 1.293,
+   "ratio": 1.0
+  },
+  {
+   "key": "094008",
+   "dur": 9.39,
+   "words": 3,
+   "spw": 3.13,
+   "ratio": 2.421
+  }
+ ],
+ "coverage_exceptions": [],
+ "coverage_n": 8,
+ "sim_flags": [],
+ "sims": [
+  {
+   "key": "094000",
+   "self": 0.889,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "094001",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "094002",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "094003",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "094004",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "094005",
+   "self": 0.857,
+   "prev": 0.0,
+   "next": 0.75,
+   "flag": false
+  },
+  {
+   "key": "094006",
+   "self": 0.846,
+   "prev": 0.75,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "094007",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "094008",
+   "self": 0.667,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  }
+ ],
+ "bad_levels": [],
+ "low_coverage": [
+  "094008"
+ ],
+ "bad_size": [],
+ "span": 41.88,
+ "dur_sum": 41.88,
+ "span_diff": 0.0,
+ "span_tol": 0.254,
+ "span_pass": true,
+ "tail_gap": 0.0,
+ "page_gaps": [
+  {
+   "page": 596,
+   "span": 135.289,
+   "covered": 36.619,
+   "uncovered": 98.67
+  },
+  {
+   "page": 597,
+   "span": 145.502,
+   "covered": 5.261,
+   "uncovered": 140.241
+  }
+ ],
+ "page_tiling_n": 4,
+ "cut_db_max": -14.8,
+ "bad_cuts": [
+  "094005",
+  "094006"
+ ],
+ "cut_db_min": -180.0,
+ "pass": true
+}
