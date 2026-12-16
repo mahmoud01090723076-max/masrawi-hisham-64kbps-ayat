@@ -136,10 +136,10 @@
   },
   {
    "key": "096019",
-   "dur": 4.12,
+   "dur": 4.24,
    "words": 5,
-   "spw": 0.824,
-   "ratio": 0.726
+   "spw": 0.848,
+   "ratio": 0.747
   }
  ],
  "coverage_exceptions": [],
@@ -290,8 +290,8 @@
  "bad_levels": [],
  "low_coverage": [],
  "bad_size": [],
- "span": 89.988,
- "dur_sum": 84.848,
+ "span": 90.108,
+ "dur_sum": 84.968,
  "span_diff": -5.14,
  "span_tol": 0.54,
  "span_pass": true,
@@ -301,8 +301,8 @@
   {
    "page": 597,
    "span": 145.502,
-   "covered": 84.848,
-   "uncovered": 60.654
+   "covered": 84.968,
+   "uncovered": 60.534
   },
   {
    "page": 598,
