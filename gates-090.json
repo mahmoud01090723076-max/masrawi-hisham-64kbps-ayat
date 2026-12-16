@@ -4,8 +4,8 @@
  "expected_keys": 21,
  "missing": [],
  "extra": [],
- "coverage_pct": 0.8,
- "coverage_pass": false,
+ "coverage_pct": 0.85,
+ "coverage_pass": true,
  "median_spw": 1.305,
  "ratios": [
   {
@@ -94,17 +94,17 @@
   },
   {
    "key": "090013",
-   "dur": 1.6,
+   "dur": 2.44,
    "words": 2,
-   "spw": 0.8,
-   "ratio": 0.613
+   "spw": 1.22,
+   "ratio": 0.935
   },
   {
    "key": "090014",
-   "dur": 6.84,
+   "dur": 6.0,
    "words": 6,
-   "spw": 1.14,
-   "ratio": 0.874
+   "spw": 1.0,
+   "ratio": 0.766
   },
   {
    "key": "090015",
@@ -151,15 +151,7 @@
  ],
  "coverage_exceptions": [],
  "coverage_n": 20,
- "sim_flags": [
-  {
-   "key": "090013",
-   "self": 0.0,
-   "prev": 0.0,
-   "next": 0.0,
-   "flag": true
-  }
- ],
+ "sim_flags": [],
  "sims": [
   {
    "key": "090000",
@@ -254,15 +246,15 @@
   },
   {
    "key": "090013",
-   "self": 0.0,
+   "self": 1.0,
    "prev": 0.0,
    "next": 0.0,
-   "flag": true
+   "flag": false
   },
   {
    "key": "090014",
    "self": 1.0,
-   "prev": 0.5,
+   "prev": 0.0,
    "next": 0.0,
    "flag": false
   },
@@ -337,8 +329,11 @@
   }
  ],
  "page_tiling_n": 4,
- "cut_db_max": -15.2,
- "bad_cuts": [],
+ "cut_db_max": -14.5,
+ "bad_cuts": [
+  "090013",
+  "090014"
+ ],
  "cut_db_min": -180.0,
- "pass": false
+ "pass": true
 }
