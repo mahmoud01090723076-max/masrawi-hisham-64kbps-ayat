@@ -374,10 +374,10 @@
   },
   {
    "key": "042053",
-   "dur": 18.03,
+   "dur": 18.35,
    "words": 15,
-   "spw": 1.202,
-   "ratio": 0.81
+   "spw": 1.223,
+   "ratio": 0.824
   }
  ],
  "coverage_exceptions": [],
@@ -766,8 +766,8 @@
  "bad_levels": [],
  "low_coverage": [],
  "bad_size": [],
- "span": 1282.185,
- "dur_sum": 1282.185,
+ "span": 1282.505,
+ "dur_sum": 1282.505,
  "span_diff": 0.0,
  "span_tol": 1.424,
  "span_pass": true,
@@ -777,8 +777,8 @@
   {
    "page": 489,
    "span": 172.904,
-   "covered": 58.673,
-   "uncovered": 114.231
+   "covered": 58.993,
+   "uncovered": 113.911
   }
  ],
  "page_tiling_n": 9,
