@@ -353,10 +353,10 @@
   },
   {
    "key": "077050",
-   "dur": 5.715,
+   "dur": 5.775,
    "words": 4,
-   "spw": 1.429,
-   "ratio": 0.857
+   "spw": 1.444,
+   "ratio": 0.866
   }
  ],
  "coverage_exceptions": [],
@@ -727,9 +727,9 @@
   "077011"
  ],
  "bad_size": [],
- "span": 313.835,
- "dur_sum": 313.835,
- "span_diff": 0.0,
+ "span": 313.895,
+ "dur_sum": 313.895,
+ "span_diff": -0.0,
  "span_tol": 1.346,
  "span_pass": true,
  "big_gaps": [],
@@ -744,13 +744,15 @@
   {
    "page": 581,
    "span": 222.407,
-   "covered": 220.739,
-   "uncovered": 1.668
+   "covered": 220.799,
+   "uncovered": 1.608
   }
  ],
  "page_tiling_n": 4,
- "cut_db_max": -15.1,
- "bad_cuts": [],
+ "cut_db_max": -13.8,
+ "bad_cuts": [
+  "077050"
+ ],
  "cut_db_min": -180.0,
  "pass": true
 }
