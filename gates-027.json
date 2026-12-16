@@ -654,10 +654,10 @@
   },
   {
    "key": "027093",
-   "dur": 19.07,
+   "dur": 19.29,
    "words": 11,
-   "spw": 1.734,
-   "ratio": 1.146
+   "spw": 1.754,
+   "ratio": 1.159
   }
  ],
  "coverage_exceptions": [],
@@ -1326,8 +1326,8 @@
  "bad_levels": [],
  "low_coverage": [],
  "bad_size": [],
- "span": 1762.61,
- "dur_sum": 1762.61,
+ "span": 1762.83,
+ "dur_sum": 1762.83,
  "span_diff": 0.0,
  "span_tol": 2.464,
  "span_pass": true,
@@ -1337,12 +1337,12 @@
   {
    "page": 385,
    "span": 182.57,
-   "covered": 98.002,
-   "uncovered": 84.568
+   "covered": 98.222,
+   "uncovered": 84.348
   }
  ],
  "page_tiling_n": 11,
- "cut_db_max": -19.2,
+ "cut_db_max": -16.1,
  "bad_cuts": [],
  "cut_db_min": -58.9,
  "pass": true
