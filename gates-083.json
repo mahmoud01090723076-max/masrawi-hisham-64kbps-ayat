@@ -4,7 +4,7 @@
  "expected_keys": 37,
  "missing": [],
  "extra": [],
- "coverage_pct": 0.944,
+ "coverage_pct": 0.972,
  "coverage_pass": true,
  "median_spw": 1.69,
  "ratios": [
@@ -150,10 +150,10 @@
   },
   {
    "key": "083021",
-   "dur": 5.97,
+   "dur": 5.23,
    "words": 2,
-   "spw": 2.985,
-   "ratio": 1.766
+   "spw": 2.615,
+   "ratio": 1.547
   },
   {
    "key": "083022",
@@ -532,8 +532,8 @@
  ],
  "bad_size": [],
  "span": 281.16,
- "dur_sum": 281.9,
- "span_diff": 0.74,
+ "dur_sum": 281.16,
+ "span_diff": 0.0,
  "span_tol": 0.982,
  "span_pass": true,
  "big_gaps": [],
@@ -558,7 +558,8 @@
   "083001",
   "083002",
   "083003",
-  "083020"
+  "083020",
+  "083021"
  ],
  "cut_db_min": -180.0,
  "pass": false
