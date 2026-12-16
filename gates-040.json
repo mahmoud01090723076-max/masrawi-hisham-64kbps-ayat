@@ -598,10 +598,10 @@
   },
   {
    "key": "040085",
-   "dur": 24.46,
+   "dur": 24.84,
    "words": 17,
-   "spw": 1.439,
-   "ratio": 0.936
+   "spw": 1.461,
+   "ratio": 0.95
   }
  ],
  "coverage_exceptions": [],
@@ -1216,8 +1216,8 @@
   "040054"
  ],
  "bad_size": [],
- "span": 1869.41,
- "dur_sum": 1869.41,
+ "span": 1869.79,
+ "dur_sum": 1869.79,
  "span_diff": 0.0,
  "span_tol": 2.256,
  "span_pass": true,
@@ -1233,13 +1233,15 @@
   {
    "page": 476,
    "span": 196.258,
-   "covered": 195.07,
-   "uncovered": 1.188
+   "covered": 195.45,
+   "uncovered": 0.808
   }
  ],
  "page_tiling_n": 12,
- "cut_db_max": -15.2,
- "bad_cuts": [],
+ "cut_db_max": -14.8,
+ "bad_cuts": [
+  "040085"
+ ],
  "cut_db_min": -180.0,
  "pass": true
 }
