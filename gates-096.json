@@ -4,142 +4,142 @@
  "expected_keys": 20,
  "missing": [],
  "extra": [],
- "coverage_pct": 0.947,
+ "coverage_pct": 0.895,
  "coverage_pass": true,
- "median_spw": 1.135,
+ "median_spw": 1.117,
  "ratios": [
   {
    "key": "096001",
    "dur": 2.51,
    "words": 5,
    "spw": 0.502,
-   "ratio": 0.442
+   "ratio": 0.449
   },
   {
    "key": "096002",
    "dur": 5.64,
    "words": 4,
    "spw": 1.41,
-   "ratio": 1.242
+   "ratio": 1.262
   },
   {
    "key": "096003",
    "dur": 3.405,
    "words": 3,
    "spw": 1.135,
-   "ratio": 1.0
+   "ratio": 1.016
   },
   {
    "key": "096004",
    "dur": 3.555,
    "words": 3,
    "spw": 1.185,
-   "ratio": 1.044
+   "ratio": 1.061
   },
   {
    "key": "096005",
    "dur": 5.39,
    "words": 5,
    "spw": 1.078,
-   "ratio": 0.95
+   "ratio": 0.965
   },
   {
    "key": "096006",
-   "dur": 6.07,
+   "dur": 7.85,
    "words": 4,
-   "spw": 1.518,
-   "ratio": 1.337
+   "spw": 1.962,
+   "ratio": 1.756
   },
   {
    "key": "096007",
-   "dur": 3.91,
+   "dur": 3.0,
    "words": 3,
-   "spw": 1.303,
-   "ratio": 1.148
+   "spw": 1.0,
+   "ratio": 0.895
   },
   {
    "key": "096008",
-   "dur": 6.17,
+   "dur": 5.3,
    "words": 4,
-   "spw": 1.542,
-   "ratio": 1.359
+   "spw": 1.325,
+   "ratio": 1.186
   },
   {
    "key": "096009",
    "dur": 2.39,
    "words": 3,
    "spw": 0.797,
-   "ratio": 0.702
+   "ratio": 0.714
   },
   {
    "key": "096010",
    "dur": 2.265,
    "words": 3,
    "spw": 0.755,
-   "ratio": 0.665
+   "ratio": 0.676
   },
   {
    "key": "096011",
    "dur": 6.345,
    "words": 5,
    "spw": 1.269,
-   "ratio": 1.118
+   "ratio": 1.136
   },
   {
    "key": "096012",
    "dur": 2.27,
    "words": 3,
    "spw": 0.757,
-   "ratio": 0.667
+   "ratio": 0.678
   },
   {
    "key": "096013",
    "dur": 5.778,
    "words": 4,
    "spw": 1.444,
-   "ratio": 1.272
+   "ratio": 1.293
   },
   {
    "key": "096014",
    "dur": 4.26,
    "words": 5,
    "spw": 0.852,
-   "ratio": 0.751
+   "ratio": 0.763
   },
   {
    "key": "096015",
    "dur": 6.7,
    "words": 6,
    "spw": 1.117,
-   "ratio": 0.984
+   "ratio": 1.0
   },
   {
    "key": "096016",
    "dur": 4.86,
    "words": 3,
    "spw": 1.62,
-   "ratio": 1.427
+   "ratio": 1.45
   },
   {
    "key": "096017",
    "dur": 2.08,
    "words": 2,
    "spw": 1.04,
-   "ratio": 0.916
+   "ratio": 0.931
   },
   {
    "key": "096018",
    "dur": 2.32,
    "words": 2,
    "spw": 1.16,
-   "ratio": 1.022
+   "ratio": 1.038
   },
   {
    "key": "096019",
    "dur": 4.24,
    "words": 5,
    "spw": 0.848,
-   "ratio": 0.747
+   "ratio": 0.759
   }
  ],
  "coverage_exceptions": [],
@@ -190,7 +190,7 @@
   },
   {
    "key": "096006",
-   "self": 0.8,
+   "self": 0.824,
    "prev": 0.2,
    "next": 0.333,
    "flag": false
