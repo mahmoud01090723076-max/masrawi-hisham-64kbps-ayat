@@ -143,10 +143,10 @@
   },
   {
    "key": "090020",
-   "dur": 4.94,
+   "dur": 5.02,
    "words": 3,
-   "spw": 1.647,
-   "ratio": 1.262
+   "spw": 1.673,
+   "ratio": 1.282
   }
  ],
  "coverage_exceptions": [],
@@ -307,8 +307,8 @@
   "090020"
  ],
  "bad_size": [],
- "span": 108.986,
- "dur_sum": 108.986,
+ "span": 109.066,
+ "dur_sum": 109.066,
  "span_diff": 0.0,
  "span_tol": 0.566,
  "span_pass": true,
@@ -318,8 +318,8 @@
   {
    "page": 594,
    "span": 151.98,
-   "covered": 108.986,
-   "uncovered": 42.994
+   "covered": 109.066,
+   "uncovered": 42.914
   },
   {
    "page": 595,
