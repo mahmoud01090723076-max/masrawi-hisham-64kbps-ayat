@@ -157,17 +157,17 @@
   },
   {
    "key": "069022",
-   "dur": 5.31,
+   "dur": 4.83,
    "words": 3,
-   "spw": 1.77,
-   "ratio": 1.171
+   "spw": 1.61,
+   "ratio": 1.066
   },
   {
    "key": "069023",
-   "dur": 3.41,
+   "dur": 3.89,
    "words": 2,
-   "spw": 1.705,
-   "ratio": 1.128
+   "spw": 1.945,
+   "ratio": 1.287
   },
   {
    "key": "069024",
@@ -776,7 +776,7 @@
   }
  ],
  "page_tiling_n": 5,
- "cut_db_max": -16.2,
+ "cut_db_max": -15.4,
  "bad_cuts": [],
  "cut_db_min": -180.0,
  "pass": true
