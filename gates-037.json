@@ -10,10 +10,10 @@
  "ratios": [
   {
    "key": "037001",
-   "dur": 3.1,
+   "dur": 3.45,
    "words": 2,
-   "spw": 1.55,
-   "ratio": 0.836
+   "spw": 1.725,
+   "ratio": 0.93
   },
   {
    "key": "037002",
@@ -2583,8 +2583,10 @@
  "tail_gap": 0.0,
  "page_gaps": [],
  "page_tiling_n": 9,
- "cut_db_max": -15.1,
- "bad_cuts": [],
+ "cut_db_max": -14.2,
+ "bad_cuts": [
+  "037001"
+ ],
  "cut_db_min": -180.0,
  "pass": true
 }
