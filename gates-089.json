@@ -451,6 +451,7 @@
  "span_diff": -0.96,
  "span_tol": 0.826,
  "span_pass": true,
+ "big_gaps": [],
  "tail_gap": 0.96,
  "page_gaps": [
   {

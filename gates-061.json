@@ -122,48 +122,48 @@
    "key": "061001",
    "self": 1.0,
    "prev": 0.0,
-   "next": 0.25,
+   "next": 0.125,
    "flag": false
   },
   {
    "key": "061002",
    "self": 1.0,
-   "prev": 0.182,
-   "next": 0.667,
+   "prev": 0.091,
+   "next": 0.444,
    "flag": false
   },
   {
    "key": "061003",
    "self": 1.0,
-   "prev": 0.625,
-   "next": 0.182,
+   "prev": 0.5,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "061004",
    "self": 1.0,
-   "prev": 0.222,
-   "next": 0.13,
+   "prev": 0.0,
+   "next": 0.087,
    "flag": false
   },
   {
    "key": "061005",
    "self": 1.0,
-   "prev": 0.273,
-   "next": 0.29,
+   "prev": 0.182,
+   "next": 0.194,
    "flag": false
   },
   {
    "key": "061006",
    "self": 1.0,
-   "prev": 0.478,
-   "next": 0.438,
+   "prev": 0.261,
+   "next": 0.125,
    "flag": false
   },
   {
    "key": "061007",
    "self": 0.938,
-   "prev": 0.194,
+   "prev": 0.065,
    "next": 0.182,
    "flag": false
   },
@@ -171,13 +171,13 @@
    "key": "061008",
    "self": 0.914,
    "prev": 0.125,
-   "next": 0.286,
+   "next": 0.071,
    "flag": false
   },
   {
    "key": "061009",
    "self": 1.0,
-   "prev": 0.364,
+   "prev": 0.182,
    "next": 0.182,
    "flag": false
   },
@@ -185,34 +185,34 @@
    "key": "061010",
    "self": 0.909,
    "prev": 0.143,
-   "next": 0.067,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "061011",
    "self": 0.95,
-   "prev": 0.182,
-   "next": 0.118,
+   "prev": 0.0,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "061012",
    "self": 0.941,
-   "prev": 0.133,
-   "next": 0.222,
+   "prev": 0.0,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "061013",
    "self": 1.0,
-   "prev": 0.118,
-   "next": 0.143,
+   "prev": 0.059,
+   "next": 0.057,
    "flag": false
   },
   {
    "key": "061014",
    "self": 1.0,
-   "prev": 0.444,
+   "prev": 0.222,
    "next": 0.0,
    "flag": false
   }
@@ -225,6 +225,8 @@
  "span_diff": 0.0,
  "span_tol": 0.41,
  "span_pass": true,
+ "big_gaps": [],
+ "tail_gap": 0.0,
  "page_gaps": [
   {
    "page": 551,

@@ -65,8 +65,8 @@
   {
    "key": "097002",
    "self": 1.0,
-   "prev": 0.4,
-   "next": 0.333,
+   "prev": 0.2,
+   "next": 0.0,
    "flag": false
   },
   {
@@ -99,6 +99,7 @@
  "span_diff": -1.4,
  "span_tol": 0.176,
  "span_pass": true,
+ "big_gaps": [],
  "tail_gap": 1.4,
  "page_gaps": [
   {

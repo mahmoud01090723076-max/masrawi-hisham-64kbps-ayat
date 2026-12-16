@@ -80,13 +80,13 @@
    "key": "102001",
    "self": 1.0,
    "prev": 0.0,
-   "next": 0.333,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "102002",
    "self": 1.0,
-   "prev": 0.5,
+   "prev": 0.0,
    "next": 0.0,
    "flag": false
   },
@@ -108,14 +108,14 @@
    "key": "102005",
    "self": 1.0,
    "prev": 0.5,
-   "next": 0.5,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "102006",
    "self": 1.0,
-   "prev": 0.2,
-   "next": 0.25,
+   "prev": 0.0,
+   "next": 0.0,
    "flag": false
   },
   {
@@ -141,6 +141,7 @@
  "span_diff": -0.0,
  "span_tol": 0.254,
  "span_pass": true,
+ "big_gaps": [],
  "tail_gap": 0.0,
  "page_gaps": [
   {

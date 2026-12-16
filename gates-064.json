@@ -150,125 +150,125 @@
    "key": "064001",
    "self": 0.957,
    "prev": 0.0,
-   "next": 0.091,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "064002",
    "self": 0.989,
-   "prev": 0.118,
-   "next": 0.222,
+   "prev": 0.0,
+   "next": 0.111,
    "flag": false
   },
   {
    "key": "064003",
    "self": 1.0,
-   "prev": 0.273,
-   "next": 0.286,
+   "prev": 0.091,
+   "next": 0.214,
    "flag": false
   },
   {
    "key": "064004",
    "self": 1.0,
-   "prev": 0.444,
-   "next": 0.308,
+   "prev": 0.333,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "064005",
    "self": 0.926,
-   "prev": 0.214,
-   "next": 0.25,
+   "prev": 0.071,
+   "next": 0.062,
    "flag": false
   },
   {
    "key": "064006",
    "self": 1.0,
-   "prev": 0.231,
-   "next": 0.111,
+   "prev": 0.0,
+   "next": 0.056,
    "flag": false
   },
   {
    "key": "064007",
    "self": 0.87,
    "prev": 0.062,
-   "next": 0.3,
+   "next": 0.1,
    "flag": false
   },
   {
    "key": "064008",
    "self": 1.0,
-   "prev": 0.111,
+   "prev": 0.056,
    "next": 0.037,
    "flag": false
   },
   {
    "key": "064009",
    "self": 0.963,
-   "prev": 0.4,
-   "next": 0.364,
+   "prev": 0.1,
+   "next": 0.182,
    "flag": false
   },
   {
    "key": "064010",
    "self": 0.909,
-   "prev": 0.111,
-   "next": 0.062,
+   "prev": 0.074,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "064011",
    "self": 1.0,
-   "prev": 0.091,
-   "next": 0.273,
+   "prev": 0.0,
+   "next": 0.091,
    "flag": false
   },
   {
    "key": "064012",
    "self": 1.0,
-   "prev": 0.125,
-   "next": 0.444,
+   "prev": 0.062,
+   "next": 0.222,
    "flag": false
   },
   {
    "key": "064013",
    "self": 0.921,
-   "prev": 0.273,
-   "next": 0.056,
+   "prev": 0.091,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "064014",
    "self": 1.0,
-   "prev": 0.222,
-   "next": 0.625,
+   "prev": 0.111,
+   "next": 0.25,
    "flag": false
   },
   {
    "key": "064015",
    "self": 1.0,
-   "prev": 0.167,
-   "next": 0.062,
+   "prev": 0.056,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "064016",
    "self": 0.813,
-   "prev": 0.125,
-   "next": 0.167,
+   "prev": 0.0,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "064017",
    "self": 1.0,
-   "prev": 0.125,
-   "next": 0.6,
+   "prev": 0.062,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "064018",
    "self": 1.0,
-   "prev": 0.25,
+   "prev": 0.0,
    "next": 0.0,
    "flag": false
   }
@@ -281,6 +281,8 @@
  "span_diff": 0.0,
  "span_tol": 0.514,
  "span_pass": true,
+ "big_gaps": [],
+ "tail_gap": 0.0,
  "page_gaps": [],
  "page_tiling_n": 4,
  "cut_db_max": -15.5,

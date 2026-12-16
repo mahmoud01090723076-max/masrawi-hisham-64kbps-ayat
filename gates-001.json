@@ -68,20 +68,20 @@
    "key": "001001",
    "self": 1.0,
    "prev": 0.0,
-   "next": 0.5,
+   "next": 0.25,
    "flag": false
   },
   {
    "key": "001002",
    "self": 1.0,
-   "prev": 0.5,
-   "next": 0.5,
+   "prev": 0.25,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "001003",
    "self": 1.0,
-   "prev": 0.25,
+   "prev": 0.0,
    "next": 0.0,
    "flag": false
   },
@@ -103,7 +103,7 @@
    "key": "001006",
    "self": 1.0,
    "prev": 0.0,
-   "next": 0.111,
+   "next": 0.0,
    "flag": false
   },
   {
@@ -122,6 +122,8 @@
  "span_diff": 0.0,
  "span_tol": 0.202,
  "span_pass": true,
+ "big_gaps": [],
+ "tail_gap": 0.0,
  "page_gaps": [],
  "page_tiling_n": 2,
  "cut_db_max": -43.1,

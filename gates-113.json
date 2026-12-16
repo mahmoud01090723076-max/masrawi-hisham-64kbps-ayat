@@ -99,6 +99,7 @@
  "span_diff": 0.0,
  "span_tol": 0.176,
  "span_pass": true,
+ "big_gaps": [],
  "tail_gap": 0.0,
  "page_gaps": [],
  "page_tiling_n": 2,

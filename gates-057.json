@@ -227,153 +227,153 @@
    "key": "057001",
    "self": 0.974,
    "prev": 0.0,
-   "next": 0.364,
+   "next": 0.273,
    "flag": false
   },
   {
    "key": "057002",
    "self": 0.925,
-   "prev": 0.444,
-   "next": 0.556,
+   "prev": 0.333,
+   "next": 0.444,
    "flag": false
   },
   {
    "key": "057003",
    "self": 0.911,
    "prev": 0.273,
-   "next": 0.056,
+   "next": 0.028,
    "flag": false
   },
   {
    "key": "057004",
    "self": 0.947,
-   "prev": 0.333,
-   "next": 0.5,
+   "prev": 0.222,
+   "next": 0.375,
    "flag": false
   },
   {
    "key": "057005",
    "self": 0.901,
-   "prev": 0.111,
-   "next": 0.333,
+   "prev": 0.083,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "057006",
    "self": 1.0,
-   "prev": 0.375,
-   "next": 0.133,
+   "prev": 0.0,
+   "next": 0.067,
    "flag": false
   },
   {
    "key": "057007",
    "self": 0.905,
-   "prev": 0.333,
-   "next": 0.067,
+   "prev": 0.083,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "057008",
    "self": 1.0,
-   "prev": 0.2,
-   "next": 0.118,
+   "prev": 0.0,
+   "next": 0.059,
    "flag": false
   },
   {
    "key": "057009",
    "self": 1.0,
-   "prev": 0.133,
-   "next": 0.189,
+   "prev": 0.067,
+   "next": 0.054,
    "flag": false
   },
   {
    "key": "057010",
    "self": 0.973,
-   "prev": 0.353,
-   "next": 0.333,
+   "prev": 0.118,
+   "next": 0.167,
    "flag": false
   },
   {
    "key": "057011",
    "self": 0.878,
-   "prev": 0.081,
-   "next": 0.091,
+   "prev": 0.108,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "057012",
    "self": 1.0,
-   "prev": 0.167,
-   "next": 0.222,
+   "prev": 0.0,
+   "next": 0.111,
    "flag": false
   },
   {
    "key": "057013",
    "self": 0.926,
-   "prev": 0.227,
-   "next": 0.2,
+   "prev": 0.136,
+   "next": 0.05,
    "flag": false
   },
   {
    "key": "057014",
    "self": 0.9,
-   "prev": 0.148,
-   "next": 0.267,
+   "prev": 0.0,
+   "next": 0.067,
    "flag": false
   },
   {
    "key": "057015",
    "self": 1.0,
-   "prev": 0.1,
-   "next": 0.179,
+   "prev": 0.0,
+   "next": 0.071,
    "flag": false
   },
   {
    "key": "057016",
    "self": 1.0,
-   "prev": 0.267,
-   "next": 0.385,
+   "prev": 0.133,
+   "next": 0.154,
    "flag": false
   },
   {
    "key": "057017",
    "self": 1.0,
-   "prev": 0.179,
-   "next": 0.25,
+   "prev": 0.071,
+   "next": 0.083,
    "flag": false
   },
   {
    "key": "057018",
    "self": 1.0,
-   "prev": 0.231,
-   "next": 0.2,
+   "prev": 0.077,
+   "next": 0.05,
    "flag": false
   },
   {
    "key": "057019",
    "self": 0.95,
-   "prev": 0.417,
-   "next": 0.103,
+   "prev": 0.083,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "057020",
    "self": 0.974,
-   "prev": 0.25,
-   "next": 0.32,
+   "prev": 0.05,
+   "next": 0.12,
    "flag": false
   },
   {
    "key": "057021",
    "self": 0.909,
-   "prev": 0.154,
-   "next": 0.238,
+   "prev": 0.026,
+   "next": 0.143,
    "flag": false
   },
   {
    "key": "057022",
    "self": 1.0,
-   "prev": 0.16,
+   "prev": 0.08,
    "next": 0.067,
    "flag": false
   },
@@ -381,48 +381,48 @@
    "key": "057023",
    "self": 1.0,
    "prev": 0.048,
-   "next": 0.167,
+   "next": 0.083,
    "flag": false
   },
   {
    "key": "057024",
    "self": 0.929,
    "prev": 0.067,
-   "next": 0.214,
+   "next": 0.143,
    "flag": false
   },
   {
    "key": "057025",
    "self": 1.0,
-   "prev": 0.583,
-   "next": 0.5,
+   "prev": 0.333,
+   "next": 0.214,
    "flag": false
   },
   {
    "key": "057026",
    "self": 1.0,
-   "prev": 0.214,
-   "next": 0.256,
+   "prev": 0.143,
+   "next": 0.179,
    "flag": false
   },
   {
    "key": "057027",
    "self": 0.974,
-   "prev": 0.571,
-   "next": 0.286,
+   "prev": 0.429,
+   "next": 0.143,
    "flag": false
   },
   {
    "key": "057028",
    "self": 0.905,
-   "prev": 0.103,
-   "next": 0.273,
+   "prev": 0.051,
+   "next": 0.091,
    "flag": false
   },
   {
    "key": "057029",
    "self": 0.906,
-   "prev": 0.143,
+   "prev": 0.095,
    "next": 0.0,
    "flag": false
   }
@@ -435,6 +435,8 @@
  "span_diff": 0.0,
  "span_tol": 0.8,
  "span_pass": true,
+ "big_gaps": [],
+ "tail_gap": 0.0,
  "page_gaps": [
   {
    "page": 537,

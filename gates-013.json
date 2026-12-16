@@ -325,300 +325,300 @@
    "key": "013001",
    "self": 1.0,
    "prev": 0.0,
-   "next": 0.231,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "013002",
    "self": 1.0,
-   "prev": 0.333,
-   "next": 0.208,
+   "prev": 0.0,
+   "next": 0.083,
    "flag": false
   },
   {
    "key": "013003",
    "self": 0.958,
-   "prev": 0.192,
-   "next": 0.222,
+   "prev": 0.038,
+   "next": 0.148,
    "flag": false
   },
   {
    "key": "013004",
    "self": 0.926,
-   "prev": 0.292,
+   "prev": 0.208,
    "next": 0.04,
    "flag": false
   },
   {
    "key": "013005",
    "self": 0.96,
-   "prev": 0.185,
-   "next": 0.05,
+   "prev": 0.037,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "013006",
    "self": 1.0,
-   "prev": 0.04,
-   "next": 0.2,
+   "prev": 0.0,
+   "next": 0.067,
    "flag": false
   },
   {
    "key": "013007",
    "self": 0.86,
-   "prev": 0.15,
-   "next": 0.133,
+   "prev": 0.0,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "013008",
    "self": 0.933,
-   "prev": 0.133,
+   "prev": 0.067,
    "next": 0.2,
    "flag": false
   },
   {
    "key": "013009",
    "self": 1.0,
-   "prev": 0.067,
-   "next": 0.071,
+   "prev": 0.0,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "013010",
    "self": 0.962,
    "prev": 0.0,
-   "next": 0.171,
+   "next": 0.086,
    "flag": false
   },
   {
    "key": "013011",
    "self": 0.962,
-   "prev": 0.429,
-   "next": 0.222,
+   "prev": 0.214,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "013012",
    "self": 0.889,
-   "prev": 0.057,
-   "next": 0.158,
+   "prev": 0.0,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "013013",
    "self": 0.895,
-   "prev": 0.111,
-   "next": 0.148,
+   "prev": 0.0,
+   "next": 0.074,
    "flag": false
   },
   {
    "key": "013014",
    "self": 0.926,
-   "prev": 0.316,
-   "next": 0.636,
+   "prev": 0.105,
+   "next": 0.182,
    "flag": false
   },
   {
    "key": "013015",
    "self": 0.909,
-   "prev": 0.148,
-   "next": 0.111,
+   "prev": 0.0,
+   "next": 0.067,
    "flag": false
   },
   {
    "key": "013016",
    "self": 0.856,
-   "prev": 0.455,
-   "next": 0.238,
+   "prev": 0.182,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "013017",
    "self": 0.929,
-   "prev": 0.156,
-   "next": 0.259,
+   "prev": 0.044,
+   "next": 0.074,
    "flag": false
   },
   {
    "key": "013018",
    "self": 0.911,
-   "prev": 0.214,
-   "next": 0.267,
+   "prev": 0.095,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "013019",
    "self": 0.933,
-   "prev": 0.222,
-   "next": 0.286,
+   "prev": 0.074,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "013020",
    "self": 1.0,
-   "prev": 0.133,
-   "next": 0.308,
+   "prev": 0.0,
+   "next": 0.154,
    "flag": false
   },
   {
    "key": "013021",
    "self": 0.943,
-   "prev": 0.429,
-   "next": 0.263,
+   "prev": 0.286,
+   "next": 0.105,
    "flag": false
   },
   {
    "key": "013022",
    "self": 0.947,
-   "prev": 0.462,
-   "next": 0.333,
+   "prev": 0.231,
+   "next": 0.067,
    "flag": false
   },
   {
    "key": "013023",
    "self": 0.933,
-   "prev": 0.211,
-   "next": 0.143,
+   "prev": 0.0,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "013024",
    "self": 0.862,
-   "prev": 0.133,
-   "next": 0.13,
+   "prev": 0.067,
+   "next": 0.043,
    "flag": false
   },
   {
    "key": "013025",
    "self": 0.957,
    "prev": 0.286,
-   "next": 0.438,
+   "next": 0.125,
    "flag": false
   },
   {
    "key": "013026",
    "self": 0.938,
-   "prev": 0.217,
-   "next": 0.158,
+   "prev": 0.087,
+   "next": 0.053,
    "flag": false
   },
   {
    "key": "013027",
    "self": 0.939,
-   "prev": 0.25,
-   "next": 0.455,
+   "prev": 0.125,
+   "next": 0.182,
    "flag": false
   },
   {
    "key": "013028",
    "self": 1.0,
-   "prev": 0.263,
-   "next": 0.5,
+   "prev": 0.105,
+   "next": 0.25,
    "flag": false
   },
   {
    "key": "013029",
    "self": 0.875,
-   "prev": 0.364,
-   "next": 0.143,
+   "prev": 0.182,
+   "next": 0.036,
    "flag": false
   },
   {
    "key": "013030",
    "self": 0.902,
-   "prev": 0.5,
-   "next": 0.137,
+   "prev": 0.25,
+   "next": 0.039,
    "flag": false
   },
   {
    "key": "013031",
    "self": 0.919,
-   "prev": 0.286,
-   "next": 0.462,
+   "prev": 0.107,
+   "next": 0.231,
    "flag": false
   },
   {
    "key": "013032",
    "self": 0.891,
-   "prev": 0.137,
-   "next": 0.128,
+   "prev": 0.039,
+   "next": 0.051,
    "flag": false
   },
   {
    "key": "013033",
    "self": 0.893,
    "prev": 0.231,
-   "next": 0.429,
+   "next": 0.286,
    "flag": false
   },
   {
    "key": "013034",
    "self": 0.819,
-   "prev": 0.128,
-   "next": 0.105,
+   "prev": 0.077,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "013035",
    "self": 0.947,
-   "prev": 0.214,
-   "next": 0.16,
+   "prev": 0.0,
+   "next": 0.04,
    "flag": false
   },
   {
    "key": "013036",
    "self": 0.94,
-   "prev": 0.263,
-   "next": 0.35,
+   "prev": 0.053,
+   "next": 0.1,
    "flag": false
   },
   {
    "key": "013037",
    "self": 0.9,
-   "prev": 0.2,
-   "next": 0.238,
+   "prev": 0.12,
+   "next": 0.095,
    "flag": false
   },
   {
    "key": "013038",
    "self": 1.0,
-   "prev": 0.2,
-   "next": 0.5,
+   "prev": 0.1,
+   "next": 0.125,
    "flag": false
   },
   {
    "key": "013039",
    "self": 0.871,
-   "prev": 0.19,
-   "next": 0.231,
+   "prev": 0.095,
+   "next": 0.077,
    "flag": false
   },
   {
    "key": "013040",
    "self": 0.923,
-   "prev": 0.125,
-   "next": 0.125,
+   "prev": 0.0,
+   "next": 0.062,
    "flag": false
   },
   {
    "key": "013041",
    "self": 0.938,
-   "prev": 0.154,
-   "next": 0.056,
+   "prev": 0.077,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "013042",
    "self": 0.944,
-   "prev": 0.062,
-   "next": 0.133,
+   "prev": 0.0,
+   "next": 0.067,
    "flag": false
   },
   {
    "key": "013043",
    "self": 0.913,
-   "prev": 0.167,
+   "prev": 0.056,
    "next": 0.0,
    "flag": false
   }
@@ -631,6 +631,8 @@
  "span_diff": 0.0,
  "span_tol": 1.164,
  "span_pass": true,
+ "big_gaps": [],
+ "tail_gap": 0.0,
  "page_gaps": [
   {
    "page": 255,

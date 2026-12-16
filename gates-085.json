@@ -178,20 +178,20 @@
    "key": "085001",
    "self": 1.0,
    "prev": 0.0,
-   "next": 1.0,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "085002",
    "self": 1.0,
-   "prev": 0.667,
+   "prev": 0.0,
    "next": 0.0,
    "flag": false
   },
   {
    "key": "085003",
    "self": 0.783,
-   "prev": 0.5,
+   "prev": 0.0,
    "next": 0.0,
    "flag": false
   },
@@ -199,13 +199,13 @@
    "key": "085004",
    "self": 1.0,
    "prev": 0.0,
-   "next": 0.333,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "085005",
    "self": 1.0,
-   "prev": 0.333,
+   "prev": 0.0,
    "next": 0.0,
    "flag": false
   },
@@ -213,41 +213,41 @@
    "key": "085006",
    "self": 0.846,
    "prev": 0.0,
-   "next": 0.333,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "085007",
    "self": 1.0,
-   "prev": 0.75,
-   "next": 0.222,
+   "prev": 0.25,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "085008",
    "self": 0.975,
-   "prev": 0.333,
+   "prev": 0.0,
    "next": 0.1,
    "flag": false
   },
   {
    "key": "085009",
    "self": 0.921,
-   "prev": 0.222,
+   "prev": 0.0,
    "next": 0.143,
    "flag": false
   },
   {
    "key": "085010",
    "self": 1.0,
-   "prev": 0.2,
-   "next": 0.286,
+   "prev": 0.1,
+   "next": 0.214,
    "flag": false
   },
   {
    "key": "085011",
    "self": 1.0,
-   "prev": 0.286,
+   "prev": 0.214,
    "next": 0.25,
    "flag": false
   },
@@ -297,13 +297,13 @@
    "key": "085018",
    "self": 1.0,
    "prev": 0.0,
-   "next": 0.2,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "085019",
    "self": 1.0,
-   "prev": 0.5,
+   "prev": 0.0,
    "next": 0.0,
    "flag": false
   },
@@ -311,14 +311,14 @@
    "key": "085020",
    "self": 0.75,
    "prev": 0.0,
-   "next": 0.25,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "085021",
    "self": 0.917,
    "prev": 0.0,
-   "next": 0.333,
+   "next": 0.0,
    "flag": false
   },
   {
@@ -337,6 +337,8 @@
  "span_diff": 0.0,
  "span_tol": 0.618,
  "span_pass": true,
+ "big_gaps": [],
+ "tail_gap": 0.0,
  "page_gaps": [
   {
    "page": 590,

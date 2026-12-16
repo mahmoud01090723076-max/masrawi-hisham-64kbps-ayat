@@ -51,7 +51,7 @@
   {
    "key": "108002",
    "self": 1.0,
-   "prev": 0.333,
+   "prev": 0.0,
    "next": 0.0,
    "flag": false
   },
@@ -71,6 +71,7 @@
  "span_diff": -0.0,
  "span_tol": 0.124,
  "span_pass": true,
+ "big_gaps": [],
  "tail_gap": 0.0,
  "page_gaps": [
   {

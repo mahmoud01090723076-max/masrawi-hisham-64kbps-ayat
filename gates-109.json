@@ -73,34 +73,34 @@
    "key": "109002",
    "self": 1.0,
    "prev": 0.0,
-   "next": 0.8,
+   "next": 0.4,
    "flag": false
   },
   {
    "key": "109003",
    "self": 1.0,
-   "prev": 1.0,
-   "next": 1.0,
+   "prev": 0.5,
+   "next": 0.4,
    "flag": false
   },
   {
    "key": "109004",
    "self": 1.0,
-   "prev": 1.0,
-   "next": 1.0,
+   "prev": 0.4,
+   "next": 0.4,
    "flag": false
   },
   {
    "key": "109005",
    "self": 0.8,
-   "prev": 0.6,
-   "next": 0.25,
+   "prev": 0.4,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "109006",
    "self": 0.812,
-   "prev": 0.2,
+   "prev": 0.0,
    "next": 0.0,
    "flag": false
   }
@@ -113,6 +113,7 @@
  "span_diff": 0.0,
  "span_tol": 0.202,
  "span_pass": true,
+ "big_gaps": [],
  "tail_gap": 0.0,
  "page_gaps": [
   {

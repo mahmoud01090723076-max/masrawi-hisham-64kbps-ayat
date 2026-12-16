@@ -127,6 +127,7 @@
  "span_diff": -0.749,
  "span_tol": 0.228,
  "span_pass": true,
+ "big_gaps": [],
  "tail_gap": 0.749,
  "page_gaps": [
   {
@@ -144,5 +145,5 @@
   "107007"
  ],
  "cut_db_min": -33.6,
- "pass": false
+ "pass": true
 }

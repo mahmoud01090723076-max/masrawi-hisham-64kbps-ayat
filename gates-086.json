@@ -130,15 +130,7 @@
  ],
  "coverage_exceptions": [],
  "coverage_n": 17,
- "sim_flags": [
-  {
-   "key": "086002",
-   "self": 0.75,
-   "prev": 1.0,
-   "next": 0.5,
-   "flag": true
-  }
- ],
+ "sim_flags": [],
  "sims": [
   {
    "key": "086000",
@@ -151,15 +143,15 @@
    "key": "086001",
    "self": 1.0,
    "prev": 0.0,
-   "next": 0.5,
+   "next": 0.25,
    "flag": false
   },
   {
    "key": "086002",
-   "self": 0.75,
-   "prev": 1.0,
-   "next": 0.5,
-   "flag": true
+   "self": 0.848,
+   "prev": 0.5,
+   "next": 0.0,
+   "flag": false
   },
   {
    "key": "086003",
@@ -171,21 +163,21 @@
   {
    "key": "086004",
    "self": 1.0,
-   "prev": 0.5,
+   "prev": 0.0,
    "next": 0.0,
    "flag": false
   },
   {
    "key": "086005",
-   "self": 0.75,
+   "self": 0.733,
    "prev": 0.0,
-   "next": 0.25,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "086006",
    "self": 1.0,
-   "prev": 0.0,
+   "prev": 0.5,
    "next": 0.2,
    "flag": false
   },
@@ -200,34 +192,34 @@
    "key": "086008",
    "self": 1.0,
    "prev": 0.0,
-   "next": 0.333,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "086009",
-   "self": 0.846,
+   "self": 0.741,
    "prev": 0.0,
    "next": 0.0,
    "flag": false
   },
   {
    "key": "086010",
-   "self": 0.833,
-   "prev": 0.333,
+   "self": 0.839,
+   "prev": 0.0,
    "next": 0.0,
    "flag": false
   },
   {
    "key": "086011",
    "self": 1.0,
-   "prev": 0.167,
-   "next": 1.0,
+   "prev": 0.0,
+   "next": 0.333,
    "flag": false
   },
   {
    "key": "086012",
    "self": 1.0,
-   "prev": 1.0,
+   "prev": 0.333,
    "next": 0.0,
    "flag": false
   },
@@ -256,13 +248,13 @@
    "key": "086016",
    "self": 1.0,
    "prev": 0.333,
-   "next": 0.25,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "086017",
-   "self": 0.878,
-   "prev": 0.5,
+   "self": 0.818,
+   "prev": 0.0,
    "next": 0.0,
    "flag": false
   }
@@ -275,6 +267,8 @@
  "span_diff": 0.0,
  "span_tol": 0.488,
  "span_pass": true,
+ "big_gaps": [],
+ "tail_gap": 0.0,
  "page_gaps": [
   {
    "page": 591,
@@ -287,5 +281,5 @@
  "cut_db_max": -22.6,
  "bad_cuts": [],
  "cut_db_min": -180.0,
- "pass": false
+ "pass": true
 }
