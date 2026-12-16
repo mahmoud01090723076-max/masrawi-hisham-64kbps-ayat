@@ -87,24 +87,24 @@
   },
   {
    "key": "090012",
-   "dur": 6.696,
+   "dur": 5.28,
    "words": 4,
-   "spw": 1.674,
-   "ratio": 1.283
+   "spw": 1.32,
+   "ratio": 1.011
   },
   {
    "key": "090013",
-   "dur": 1.4,
+   "dur": 1.6,
    "words": 2,
-   "spw": 0.7,
-   "ratio": 0.536
+   "spw": 0.8,
+   "ratio": 0.613
   },
   {
    "key": "090014",
-   "dur": 5.624,
+   "dur": 6.84,
    "words": 6,
-   "spw": 0.937,
-   "ratio": 0.718
+   "spw": 1.14,
+   "ratio": 0.874
   },
   {
    "key": "090015",
@@ -151,7 +151,15 @@
  ],
  "coverage_exceptions": [],
  "coverage_n": 20,
- "sim_flags": [],
+ "sim_flags": [
+  {
+   "key": "090013",
+   "self": 0.0,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": true
+  }
+ ],
  "sims": [
   {
    "key": "090000",
@@ -246,15 +254,15 @@
   },
   {
    "key": "090013",
-   "self": 1.0,
+   "self": 0.0,
    "prev": 0.0,
    "next": 0.0,
-   "flag": false
+   "flag": true
   },
   {
    "key": "090014",
    "self": 1.0,
-   "prev": 0.0,
+   "prev": 0.5,
    "next": 0.0,
    "flag": false
   },
@@ -312,6 +320,7 @@
  "span_diff": 0.0,
  "span_tol": 0.566,
  "span_pass": true,
+ "big_gaps": [],
  "tail_gap": 0.0,
  "page_gaps": [
   {
