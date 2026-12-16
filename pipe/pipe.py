@@ -224,7 +224,7 @@ def unit_bounds(units, asr, env, hop, page_dur):
 
 
 
-def gap_cut2(env, hop, t_end_last, t_start_next, min_run_ms=60, rel_db=4.0, floor_db=-22.0):
+def gap_cut2(env, hop, t_end_last, t_start_next, min_run_ms=60, rel_db=4.0, floor_db=-22.0, max_ahead=None):
     """Cut inside the pause between two words.
 
     Windows tried in order: [end-0.25, next+0.60], [end-0.45, next+1.60],
@@ -234,7 +234,11 @@ def gap_cut2(env, hop, t_end_last, t_start_next, min_run_ms=60, rel_db=4.0, floo
     frame of the FIRST window is used (never a different word's pause)."""
     first = None
     for a_off, b_off in ((-0.25, 0.60), (-0.45, 1.60), (-0.60, 3.00)):
-        a = max(0.0, t_end_last + a_off); b = max(a + 0.05, t_start_next + b_off)
+        a = max(0.0, t_end_last + a_off)
+        b = t_start_next + b_off
+        if max_ahead is not None:
+            b = min(b, t_start_next + max_ahead)   # never cut past the middle of the next word
+        b = max(a + 0.05, b)
         i0 = max(0, int(a / hop)); i1 = min(len(env), int(np.ceil(b / hop)))
         if i1 - i0 < 3:
             continue

@@ -199,6 +199,25 @@ def main():
         for e, a_i in pairs: matched[owner[e]] = matched.get(owner[e], 0) + 1
         cov = {q.ayah_key(ai): (matched.get(ai, 0), len(q.ayah_words(ai))) for ai in ayahs}
         units = build_units(q, ayahs, gasr, pairs, exp, owner)
+        # If the basmalah was swallowed into the first ayah's unit (whisper drops
+        # "بسم" and matches الله/الرحمن/الرحيم to the ayah text), split it out by
+        # the basmalah tail pattern so the NNN000 file still exists.
+        if s not in (1, 9) and ("%03d000" % s) in keys and not any(u.get("key") == "%03d000" % s for u in units):
+            import difflib as _dl
+            _f0 = next((i for i, u in enumerate(units) if u.get("key") == "%03d001" % s), None)
+            if _f0 is not None:
+                _u = units[_f0]; _ws = [gwords[i]["norm"] for i in range(_u["i0"], _u["i1"] + 1)]
+                def _m(a, b):
+                    return _dl.SequenceMatcher(None, a, b).ratio() >= 0.7
+                _j = None
+                for _i in range(2, len(_ws)):
+                    if _m(_ws[_i], "الرحيم") and _m(_ws[_i-1], "الرحمن") and _m(_ws[_i-2], "الله"):
+                        _j = _i; break
+                if _j is not None and _u["i0"] + _j + 1 <= _u["i1"]:
+                    _b = {"kind": "basmalah", "ayah": _u["ayah"], "key": "%03d000" % s,
+                          "i0": _u["i0"], "i1": _u["i0"] + _j}
+                    _u["i0"] = _u["i0"] + _j + 1
+                    units.insert(_f0, _b)
         # A unit whose ASR span is far shorter than its text (merged ASR, e.g.
         # the muqatta'at "طه" heard as one word "طاها") gets its cuts pinned to
         # its own ASR word span, so the pause search cannot land inside the
@@ -225,7 +244,9 @@ def main():
             elif (k - 1) in pin:
                 c = pin[k - 1][1]
             else:
-                c = gap_cut2(env, hop, gwords[units[k-1]["i1"]]["end"], gwords[units[k]["i0"]]["start"])
+                _nw = gwords[units[k]["i0"]]
+                c = gap_cut2(env, hop, gwords[units[k-1]["i1"]]["end"], _nw["start"],
+                             max_ahead=min(0.30, 0.5 * (_nw["end"] - _nw["start"])))
             c = min(max(c, cuts[-1] + 0.02), total)
             cuts.append(c)
         cuts.append(total)
