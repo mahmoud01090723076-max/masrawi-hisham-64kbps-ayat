@@ -4,23 +4,23 @@
  "expected_keys": 53,
  "missing": [],
  "extra": [],
- "coverage_pct": 0.962,
+ "coverage_pct": 0.942,
  "coverage_pass": true,
  "median_spw": 1.502,
  "ratios": [
   {
    "key": "069001",
-   "dur": 1.6,
+   "dur": 5.0,
    "words": 1,
-   "spw": 1.6,
-   "ratio": 1.065
+   "spw": 5.0,
+   "ratio": 3.329
   },
   {
    "key": "069002",
-   "dur": 2.44,
+   "dur": 2.29,
    "words": 2,
-   "spw": 1.22,
-   "ratio": 0.812
+   "spw": 1.145,
+   "ratio": 0.762
   },
   {
    "key": "069003",
@@ -763,18 +763,18 @@
  ],
  "bad_size": [],
  "span": 389.475,
- "dur_sum": 386.23,
- "span_diff": -3.245,
+ "dur_sum": 389.48,
+ "span_diff": 0.005,
  "span_tol": 1.398,
  "span_pass": true,
  "big_gaps": [],
- "tail_gap": 3.245,
+ "tail_gap": 0.0,
  "page_gaps": [
   {
    "page": 566,
    "span": 174.577,
-   "covered": 64.23,
-   "uncovered": 110.347
+   "covered": 67.48,
+   "uncovered": 107.097
   },
   {
    "page": 568,
@@ -784,8 +784,11 @@
   }
  ],
  "page_tiling_n": 5,
- "cut_db_max": -15.1,
- "bad_cuts": [],
+ "cut_db_max": -14.8,
+ "bad_cuts": [
+  "069001",
+  "069002"
+ ],
  "cut_db_min": -180.0,
  "pass": false
 }
