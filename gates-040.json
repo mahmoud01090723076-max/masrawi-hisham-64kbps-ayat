@@ -4,7 +4,7 @@
  "expected_keys": 86,
  "missing": [],
  "extra": [],
- "coverage_pct": 0.976,
+ "coverage_pct": 0.988,
  "coverage_pass": true,
  "median_spw": 1.538,
  "ratios": [
@@ -374,24 +374,24 @@
   },
   {
    "key": "040053",
-   "dur": 17.308,
+   "dur": 12.22,
    "words": 8,
-   "spw": 2.163,
-   "ratio": 1.406
+   "spw": 1.528,
+   "ratio": 0.993
   },
   {
    "key": "040054",
-   "dur": 3.28,
+   "dur": 7.9,
    "words": 4,
-   "spw": 0.82,
-   "ratio": 0.533
+   "spw": 1.975,
+   "ratio": 1.284
   },
   {
    "key": "040055",
-   "dur": 19.352,
+   "dur": 19.82,
    "words": 12,
-   "spw": 1.613,
-   "ratio": 1.049
+   "spw": 1.652,
+   "ratio": 1.074
   },
   {
    "key": "040056",
@@ -981,14 +981,14 @@
   },
   {
    "key": "040053",
-   "self": 0.75,
+   "self": 0.784,
    "prev": 0.0,
    "next": 0.0,
    "flag": false
   },
   {
    "key": "040054",
-   "self": 0.462,
+   "self": 0.647,
    "prev": 0.0,
    "next": 0.0,
    "flag": false
