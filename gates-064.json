@@ -10,17 +10,17 @@
  "ratios": [
   {
    "key": "064001",
-   "dur": 16.92,
+   "dur": 16.46,
    "words": 17,
-   "spw": 0.995,
-   "ratio": 0.72
+   "spw": 0.968,
+   "ratio": 0.701
   },
   {
    "key": "064002",
-   "dur": 13.01,
+   "dur": 13.53,
    "words": 11,
-   "spw": 1.183,
-   "ratio": 0.857
+   "spw": 1.23,
+   "ratio": 0.891
   },
   {
    "key": "064003",
@@ -277,8 +277,8 @@
  "low_coverage": [],
  "bad_size": [],
  "span": 325.51,
- "dur_sum": 325.51,
- "span_diff": 0.0,
+ "dur_sum": 325.57,
+ "span_diff": 0.06,
  "span_tol": 0.514,
  "span_pass": true,
  "big_gaps": [],
