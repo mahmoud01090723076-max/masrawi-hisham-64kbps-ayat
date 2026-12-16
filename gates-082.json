@@ -1,0 +1,311 @@
+{
+ "surah": 82,
+ "n_files": 20,
+ "expected_keys": 20,
+ "missing": [],
+ "extra": [],
+ "coverage_pct": 0.947,
+ "coverage_pass": true,
+ "median_spw": 1.643,
+ "ratios": [
+  {
+   "key": "082001",
+   "dur": 4.955,
+   "words": 3,
+   "spw": 1.652,
+   "ratio": 1.005
+  },
+  {
+   "key": "082002",
+   "dur": 4.95,
+   "words": 3,
+   "spw": 1.65,
+   "ratio": 1.004
+  },
+  {
+   "key": "082003",
+   "dur": 3.66,
+   "words": 3,
+   "spw": 1.22,
+   "ratio": 0.743
+  },
+  {
+   "key": "082004",
+   "dur": 4.32,
+   "words": 3,
+   "spw": 1.44,
+   "ratio": 0.876
+  },
+  {
+   "key": "082005",
+   "dur": 6.9,
+   "words": 5,
+   "spw": 1.38,
+   "ratio": 0.84
+  },
+  {
+   "key": "082006",
+   "dur": 10.365,
+   "words": 6,
+   "spw": 1.728,
+   "ratio": 1.052
+  },
+  {
+   "key": "082007",
+   "dur": 5.225,
+   "words": 4,
+   "spw": 1.306,
+   "ratio": 0.795
+  },
+  {
+   "key": "082008",
+   "dur": 10.735,
+   "words": 6,
+   "spw": 1.789,
+   "ratio": 1.089
+  },
+  {
+   "key": "082009",
+   "dur": 6.155,
+   "words": 4,
+   "spw": 1.539,
+   "ratio": 0.937
+  },
+  {
+   "key": "082010",
+   "dur": 5.81,
+   "words": 3,
+   "spw": 1.937,
+   "ratio": 1.179
+  },
+  {
+   "key": "082011",
+   "dur": 5.43,
+   "words": 2,
+   "spw": 2.715,
+   "ratio": 1.652
+  },
+  {
+   "key": "082012",
+   "dur": 5.12,
+   "words": 3,
+   "spw": 1.707,
+   "ratio": 1.039
+  },
+  {
+   "key": "082013",
+   "dur": 6.25,
+   "words": 4,
+   "spw": 1.562,
+   "ratio": 0.951
+  },
+  {
+   "key": "082014",
+   "dur": 5.37,
+   "words": 4,
+   "spw": 1.343,
+   "ratio": 0.817
+  },
+  {
+   "key": "082015",
+   "dur": 6.14,
+   "words": 3,
+   "spw": 2.047,
+   "ratio": 1.246
+  },
+  {
+   "key": "082016",
+   "dur": 6.57,
+   "words": 4,
+   "spw": 1.643,
+   "ratio": 1.0
+  },
+  {
+   "key": "082017",
+   "dur": 5.95,
+   "words": 5,
+   "spw": 1.19,
+   "ratio": 0.724
+  },
+  {
+   "key": "082018",
+   "dur": 10.085,
+   "words": 6,
+   "spw": 1.681,
+   "ratio": 1.023
+  },
+  {
+   "key": "082019",
+   "dur": 12.51,
+   "words": 9,
+   "spw": 1.39,
+   "ratio": 0.846
+  }
+ ],
+ "coverage_exceptions": [],
+ "coverage_n": 19,
+ "sim_flags": [],
+ "sims": [
+  {
+   "key": "082000",
+   "self": 0.974,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "082001",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.333,
+   "flag": false
+  },
+  {
+   "key": "082002",
+   "self": 1.0,
+   "prev": 0.333,
+   "next": 0.333,
+   "flag": false
+  },
+  {
+   "key": "082003",
+   "self": 1.0,
+   "prev": 0.333,
+   "next": 0.667,
+   "flag": false
+  },
+  {
+   "key": "082004",
+   "self": 1.0,
+   "prev": 0.667,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "082005",
+   "self": 0.872,
+   "prev": 0.0,
+   "next": 0.167,
+   "flag": false
+  },
+  {
+   "key": "082006",
+   "self": 0.852,
+   "prev": 0.0,
+   "next": 0.25,
+   "flag": false
+  },
+  {
+   "key": "082007",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.167,
+   "flag": false
+  },
+  {
+   "key": "082008",
+   "self": 0.938,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "082009",
+   "self": 0.824,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "082010",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "082011",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.333,
+   "flag": false
+  },
+  {
+   "key": "082012",
+   "self": 1.0,
+   "prev": 0.5,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "082013",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.75,
+   "flag": false
+  },
+  {
+   "key": "082014",
+   "self": 1.0,
+   "prev": 0.75,
+   "next": 0.333,
+   "flag": false
+  },
+  {
+   "key": "082015",
+   "self": 1.0,
+   "prev": 0.25,
+   "next": 0.25,
+   "flag": false
+  },
+  {
+   "key": "082016",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.2,
+   "flag": false
+  },
+  {
+   "key": "082017",
+   "self": 0.944,
+   "prev": 0.25,
+   "next": 0.667,
+   "flag": false
+  },
+  {
+   "key": "082018",
+   "self": 0.947,
+   "prev": 0.8,
+   "next": 0.111,
+   "flag": false
+  },
+  {
+   "key": "082019",
+   "self": 0.889,
+   "prev": 0.167,
+   "next": 0.0,
+   "flag": false
+  }
+ ],
+ "bad_levels": [],
+ "low_coverage": [],
+ "bad_size": [],
+ "span": 131.565,
+ "dur_sum": 131.565,
+ "span_diff": 0.0,
+ "span_tol": 0.54,
+ "span_pass": true,
+ "page_gaps": [
+  {
+   "page": 587,
+   "span": 177.894,
+   "covered": 131.565,
+   "uncovered": 46.329
+  }
+ ],
+ "page_tiling_n": 3,
+ "cut_db_max": -15.9,
+ "bad_cuts": [],
+ "cut_db_min": -180.0,
+ "pass": true
+}
