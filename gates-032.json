@@ -213,10 +213,10 @@
   },
   {
    "key": "032030",
-   "dur": 8.865,
+   "dur": 9.485,
    "words": 5,
-   "spw": 1.773,
-   "ratio": 1.127
+   "spw": 1.897,
+   "ratio": 1.206
   }
  ],
  "coverage_exceptions": [],
@@ -444,8 +444,8 @@
  "bad_levels": [],
  "low_coverage": [],
  "bad_size": [],
- "span": 586.365,
- "dur_sum": 586.365,
+ "span": 586.985,
+ "dur_sum": 586.985,
  "span_diff": 0.0,
  "span_tol": 0.826,
  "span_pass": true,
@@ -455,12 +455,12 @@
   {
    "page": 417,
    "span": 180.558,
-   "covered": 179.035,
-   "uncovered": 1.523
+   "covered": 179.655,
+   "uncovered": 0.903
   }
  ],
  "page_tiling_n": 5,
- "cut_db_max": -18.4,
+ "cut_db_max": -15.5,
  "bad_cuts": [],
  "cut_db_min": -53.8,
  "pass": true
