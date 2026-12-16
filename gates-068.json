@@ -367,10 +367,10 @@
   },
   {
    "key": "068052",
-   "dur": 6.88,
+   "dur": 6.91,
    "words": 5,
-   "spw": 1.376,
-   "ratio": 0.878
+   "spw": 1.382,
+   "ratio": 0.881
   }
  ],
  "coverage_exceptions": [],
@@ -754,9 +754,9 @@
   "068016"
  ],
  "bad_size": [],
- "span": 460.77,
- "dur_sum": 460.77,
- "span_diff": -0.0,
+ "span": 460.8,
+ "dur_sum": 460.8,
+ "span_diff": 0.0,
  "span_tol": 1.398,
  "span_pass": true,
  "big_gaps": [],
@@ -771,8 +771,8 @@
   {
    "page": 566,
    "span": 174.576,
-   "covered": 106.592,
-   "uncovered": 67.984
+   "covered": 106.622,
+   "uncovered": 67.954
   }
  ],
  "page_tiling_n": 5,
