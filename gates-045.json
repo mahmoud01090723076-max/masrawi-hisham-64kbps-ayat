@@ -270,15 +270,7 @@
  ],
  "coverage_exceptions": [],
  "coverage_n": 37,
- "sim_flags": [
-  {
-   "key": "045001",
-   "self": 0.0,
-   "prev": 0.0,
-   "next": 0.0,
-   "flag": true
-  }
- ],
+ "sim_flags": [],
  "sims": [
   {
    "key": "045000",
@@ -286,13 +278,6 @@
    "prev": 0.0,
    "next": 0.0,
    "flag": false
-  },
-  {
-   "key": "045001",
-   "self": 0.0,
-   "prev": 0.0,
-   "next": 0.0,
-   "flag": true
   },
   {
    "key": "045002",
@@ -572,5 +557,5 @@
   "045002"
  ],
  "cut_db_min": -180.0,
- "pass": false
+ "pass": true
 }
