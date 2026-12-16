@@ -17,17 +17,17 @@
   },
   {
    "key": "069002",
-   "dur": 2.29,
+   "dur": 2.15,
    "words": 2,
-   "spw": 1.145,
-   "ratio": 0.762
+   "spw": 1.075,
+   "ratio": 0.716
   },
   {
    "key": "069003",
-   "dur": 5.72,
+   "dur": 5.86,
    "words": 4,
-   "spw": 1.43,
-   "ratio": 0.952
+   "spw": 1.465,
+   "ratio": 0.975
   },
   {
    "key": "069004",
@@ -375,15 +375,7 @@
  ],
  "coverage_exceptions": [],
  "coverage_n": 52,
- "sim_flags": [
-  {
-   "key": "069002",
-   "self": 0.2,
-   "prev": 0.0,
-   "next": 0.0,
-   "flag": true
-  }
- ],
+ "sim_flags": [],
  "sims": [
   {
    "key": "069000",
@@ -398,13 +390,6 @@
    "prev": 0.0,
    "next": 0.0,
    "flag": false
-  },
-  {
-   "key": "069002",
-   "self": 0.2,
-   "prev": 0.0,
-   "next": 0.0,
-   "flag": true
   },
   {
    "key": "069003",
@@ -790,5 +775,5 @@
   "069002"
  ],
  "cut_db_min": -180.0,
- "pass": false
+ "pass": true
 }
