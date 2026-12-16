@@ -213,10 +213,10 @@
   },
   {
    "key": "067030",
-   "dur": 15.93,
+   "dur": 16.19,
    "words": 10,
-   "spw": 1.593,
-   "ratio": 1.2
+   "spw": 1.619,
+   "ratio": 1.219
   }
  ],
  "coverage_exceptions": [],
@@ -444,8 +444,8 @@
  "bad_levels": [],
  "low_coverage": [],
  "bad_size": [],
- "span": 441.455,
- "dur_sum": 441.455,
+ "span": 441.715,
+ "dur_sum": 441.715,
  "span_diff": 0.0,
  "span_tol": 0.826,
  "span_pass": true,
@@ -455,13 +455,15 @@
   {
    "page": 564,
    "span": 184.738,
-   "covered": 67.379,
-   "uncovered": 117.359
+   "covered": 67.639,
+   "uncovered": 117.099
   }
  ],
  "page_tiling_n": 5,
- "cut_db_max": -15.3,
- "bad_cuts": [],
+ "cut_db_max": -14.5,
+ "bad_cuts": [
+  "067030"
+ ],
  "cut_db_min": -180.0,
  "pass": true
 }
