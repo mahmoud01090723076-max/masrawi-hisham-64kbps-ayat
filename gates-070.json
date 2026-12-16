@@ -4,7 +4,7 @@
  "expected_keys": 45,
  "missing": [],
  "extra": [],
- "coverage_pct": 0.955,
+ "coverage_pct": 0.977,
  "coverage_pass": true,
  "median_spw": 1.447,
  "ratios": [
@@ -171,24 +171,24 @@
   },
   {
    "key": "070024",
-   "dur": 9.045,
+   "dur": 8.11,
    "words": 5,
-   "spw": 1.809,
-   "ratio": 1.25
+   "spw": 1.622,
+   "ratio": 1.121
   },
   {
    "key": "070025",
-   "dur": 4.55,
+   "dur": 4.45,
    "words": 2,
-   "spw": 2.275,
-   "ratio": 1.572
+   "spw": 2.225,
+   "ratio": 1.538
   },
   {
    "key": "070026",
-   "dur": 6.005,
+   "dur": 7.04,
    "words": 4,
-   "spw": 1.501,
-   "ratio": 1.037
+   "spw": 1.76,
+   "ratio": 1.216
   },
   {
    "key": "070027",
@@ -666,6 +666,8 @@
  "page_tiling_n": 5,
  "cut_db_max": -13.2,
  "bad_cuts": [
+  "070024",
+  "070025",
   "070044"
  ],
  "cut_db_min": -180.0,
