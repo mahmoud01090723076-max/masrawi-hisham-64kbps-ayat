@@ -31,24 +31,24 @@
   },
   {
    "key": "047004",
-   "dur": 60.14,
+   "dur": 58.5,
    "words": 38,
-   "spw": 1.583,
-   "ratio": 1.035
+   "spw": 1.539,
+   "ratio": 1.006
   },
   {
    "key": "047005",
-   "dur": 5.775,
+   "dur": 5.95,
    "words": 3,
-   "spw": 1.925,
-   "ratio": 1.258
+   "spw": 1.983,
+   "ratio": 1.296
   },
   {
    "key": "047006",
-   "dur": 7.46,
+   "dur": 8.925,
    "words": 4,
-   "spw": 1.865,
-   "ratio": 1.219
+   "spw": 2.231,
+   "ratio": 1.458
   },
   {
    "key": "047007",
@@ -565,7 +565,7 @@
  "tail_gap": 0.0,
  "page_gaps": [],
  "page_tiling_n": 6,
- "cut_db_max": -16.7,
+ "cut_db_max": -15.3,
  "bad_cuts": [],
  "cut_db_min": -180.0,
  "pass": true
