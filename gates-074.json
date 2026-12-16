@@ -4,23 +4,23 @@
  "expected_keys": 57,
  "missing": [],
  "extra": [],
- "coverage_pct": 0.875,
+ "coverage_pct": 0.893,
  "coverage_pass": true,
  "median_spw": 1.478,
  "ratios": [
   {
    "key": "074001",
-   "dur": 5.325,
+   "dur": 4.57,
    "words": 2,
-   "spw": 2.663,
-   "ratio": 1.802
+   "spw": 2.285,
+   "ratio": 1.546
   },
   {
    "key": "074002",
-   "dur": 3.035,
+   "dur": 3.75,
    "words": 2,
-   "spw": 1.518,
-   "ratio": 1.027
+   "spw": 1.875,
+   "ratio": 1.269
   },
   {
    "key": "074003",
@@ -812,18 +812,18 @@
  ],
  "bad_size": [],
  "span": 388.02,
- "dur_sum": 388.02,
- "span_diff": 0.0,
+ "dur_sum": 387.98,
+ "span_diff": -0.04,
  "span_tol": 1.502,
  "span_pass": true,
  "big_gaps": [],
- "tail_gap": 0.0,
+ "tail_gap": 0.04,
  "page_gaps": [
   {
    "page": 575,
    "span": 187.324,
-   "covered": 85.963,
-   "uncovered": 101.361
+   "covered": 85.923,
+   "uncovered": 101.401
   },
   {
    "page": 577,
@@ -833,8 +833,11 @@
   }
  ],
  "page_tiling_n": 5,
- "cut_db_max": -15.4,
- "bad_cuts": [],
+ "cut_db_max": -11.7,
+ "bad_cuts": [
+  "074001",
+  "074002"
+ ],
  "cut_db_min": -180.0,
  "pass": true
 }
