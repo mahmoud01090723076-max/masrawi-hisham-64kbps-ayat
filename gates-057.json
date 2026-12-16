@@ -206,10 +206,10 @@
   },
   {
    "key": "057029",
-   "dur": 22.865,
+   "dur": 23.165,
    "words": 22,
-   "spw": 1.039,
-   "ratio": 0.753
+   "spw": 1.053,
+   "ratio": 0.764
   }
  ],
  "coverage_exceptions": [],
@@ -430,8 +430,8 @@
  "bad_levels": [],
  "low_coverage": [],
  "bad_size": [],
- "span": 807.165,
- "dur_sum": 807.165,
+ "span": 807.465,
+ "dur_sum": 807.465,
  "span_diff": 0.0,
  "span_tol": 0.8,
  "span_pass": true,
@@ -447,8 +447,8 @@
   {
    "page": 541,
    "span": 190.406,
-   "covered": 188.822,
-   "uncovered": 1.584
+   "covered": 189.122,
+   "uncovered": 1.284
   }
  ],
  "page_tiling_n": 7,
