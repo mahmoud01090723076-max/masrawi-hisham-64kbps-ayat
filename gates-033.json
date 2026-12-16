@@ -514,10 +514,10 @@
   },
   {
    "key": "033073",
-   "dur": 24.095,
+   "dur": 26.095,
    "words": 15,
-   "spw": 1.606,
-   "ratio": 1.07
+   "spw": 1.74,
+   "ratio": 1.159
   }
  ],
  "coverage_exceptions": [],
@@ -1038,7 +1038,7 @@
   {
    "key": "033073",
    "self": 0.933,
-   "prev": 0.056,
+   "prev": 0.0,
    "next": 0.0,
    "flag": false
   }
@@ -1046,8 +1046,8 @@
  "bad_levels": [],
  "low_coverage": [],
  "bad_size": [],
- "span": 1977.82,
- "dur_sum": 1977.82,
+ "span": 1979.82,
+ "dur_sum": 1979.82,
  "span_diff": 0.0,
  "span_tol": 1.944,
  "span_pass": true,
@@ -1057,8 +1057,8 @@
   {
    "page": 427,
    "span": 202.449,
-   "covered": 199.497,
-   "uncovered": 2.952
+   "covered": 201.497,
+   "uncovered": 0.952
   }
  ],
  "page_tiling_n": 12,
