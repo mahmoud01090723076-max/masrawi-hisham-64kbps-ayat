@@ -1592,10 +1592,10 @@
   },
   {
    "key": "026227",
-   "dur": 27.37,
+   "dur": 27.77,
    "words": 19,
-   "spw": 1.441,
-   "ratio": 0.863
+   "spw": 1.462,
+   "ratio": 0.875
   }
  ],
  "coverage_exceptions": [],
@@ -3204,8 +3204,8 @@
   "026210"
  ],
  "bad_size": [],
- "span": 2192.57,
- "dur_sum": 2192.57,
+ "span": 2192.97,
+ "dur_sum": 2192.97,
  "span_diff": -0.0,
  "span_tol": 5.948,
  "span_pass": true,
@@ -3215,12 +3215,12 @@
   {
    "page": 376,
    "span": 202.267,
-   "covered": 197.152,
-   "uncovered": 5.115
+   "covered": 197.552,
+   "uncovered": 4.715
   }
  ],
  "page_tiling_n": 12,
- "cut_db_max": -17.1,
+ "cut_db_max": -15.8,
  "bad_cuts": [],
  "cut_db_min": -53.9,
  "pass": true
