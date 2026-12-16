@@ -199,10 +199,10 @@
   },
   {
    "key": "071028",
-   "dur": 20.365,
+   "dur": 20.605,
    "words": 15,
-   "spw": 1.358,
-   "ratio": 1.025
+   "spw": 1.374,
+   "ratio": 1.037
   }
  ],
  "coverage_exceptions": [],
@@ -416,8 +416,8 @@
  "bad_levels": [],
  "low_coverage": [],
  "bad_size": [],
- "span": 299.4,
- "dur_sum": 299.4,
+ "span": 299.64,
+ "dur_sum": 299.64,
  "span_diff": -0.0,
  "span_tol": 0.774,
  "span_pass": true,
@@ -429,12 +429,6 @@
    "span": 179.409,
    "covered": 120.092,
    "uncovered": 59.317
-  },
-  {
-   "page": 571,
-   "span": 180.036,
-   "covered": 179.308,
-   "uncovered": 0.728
   }
  ],
  "page_tiling_n": 4,
