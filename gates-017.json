@@ -780,10 +780,10 @@
   },
   {
    "key": "017111",
-   "dur": 25.67,
+   "dur": 26.33,
    "words": 21,
-   "spw": 1.222,
-   "ratio": 0.8
+   "spw": 1.254,
+   "ratio": 0.821
   }
  ],
  "coverage_exceptions": [],
@@ -1580,8 +1580,8 @@
   "017042"
  ],
  "bad_size": [],
- "span": 2379.465,
- "dur_sum": 2379.465,
+ "span": 2380.125,
+ "dur_sum": 2380.125,
  "span_diff": 0.0,
  "span_tol": 2.932,
  "span_pass": true,
@@ -1591,8 +1591,8 @@
   {
    "page": 293,
    "span": 194.064,
-   "covered": 144.854,
-   "uncovered": 49.21
+   "covered": 145.514,
+   "uncovered": 48.55
   }
  ],
  "page_tiling_n": 14,
