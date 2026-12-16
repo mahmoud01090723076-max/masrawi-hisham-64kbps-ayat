@@ -185,10 +185,10 @@
   },
   {
    "key": "088026",
-   "dur": 5.9,
+   "dur": 5.96,
    "words": 4,
-   "spw": 1.475,
-   "ratio": 1.057
+   "spw": 1.49,
+   "ratio": 1.068
   }
  ],
  "coverage_exceptions": [],
@@ -391,8 +391,8 @@
   "088024"
  ],
  "bad_size": [],
- "span": 131.492,
- "dur_sum": 131.492,
+ "span": 131.552,
+ "dur_sum": 131.552,
  "span_diff": 0.0,
  "span_tol": 0.722,
  "span_pass": true,
@@ -402,8 +402,8 @@
   {
    "page": 592,
    "span": 152.503,
-   "covered": 131.492,
-   "uncovered": 21.011
+   "covered": 131.552,
+   "uncovered": 20.951
   },
   {
    "page": 593,
