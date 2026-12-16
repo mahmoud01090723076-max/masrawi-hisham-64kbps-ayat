@@ -4,16 +4,16 @@
  "expected_keys": 37,
  "missing": [],
  "extra": [],
- "coverage_pct": 0.944,
+ "coverage_pct": 0.972,
  "coverage_pass": true,
  "median_spw": 1.69,
  "ratios": [
   {
    "key": "083001",
-   "dur": 5.38,
+   "dur": 5.1,
    "words": 2,
-   "spw": 2.69,
-   "ratio": 1.592
+   "spw": 2.55,
+   "ratio": 1.509
   },
   {
    "key": "083002",
@@ -267,7 +267,7 @@
  "sims": [
   {
    "key": "083000",
-   "self": 0.889,
+   "self": 0.95,
    "prev": 0.0,
    "next": 0.0,
    "flag": false
@@ -531,9 +531,9 @@
   "083034"
  ],
  "bad_size": [],
- "span": 279.495,
- "dur_sum": 279.495,
- "span_diff": -0.0,
+ "span": 281.16,
+ "dur_sum": 281.16,
+ "span_diff": 0.0,
  "span_tol": 0.982,
  "span_pass": true,
  "big_gaps": [],
@@ -542,8 +542,8 @@
   {
    "page": 587,
    "span": 177.894,
-   "covered": 46.028,
-   "uncovered": 131.866
+   "covered": 47.693,
+   "uncovered": 130.201
   },
   {
    "page": 589,
@@ -553,8 +553,9 @@
   }
  ],
  "page_tiling_n": 5,
- "cut_db_max": -14.7,
+ "cut_db_max": -13.8,
  "bad_cuts": [
+  "083001",
   "083002",
   "083003"
  ],
