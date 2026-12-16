@@ -4,23 +4,23 @@
  "expected_keys": 12,
  "missing": [],
  "extra": [],
- "coverage_pct": 0.818,
- "coverage_pass": false,
+ "coverage_pct": 0.909,
+ "coverage_pass": true,
  "median_spw": 1.41,
  "ratios": [
   {
    "key": "093001",
-   "dur": 5.37,
+   "dur": 2.1,
    "words": 1,
-   "spw": 5.37,
-   "ratio": 3.809
+   "spw": 2.1,
+   "ratio": 1.489
   },
   {
    "key": "093002",
-   "dur": 3.15,
+   "dur": 3.58,
    "words": 3,
-   "spw": 1.05,
-   "ratio": 0.745
+   "spw": 1.193,
+   "ratio": 0.846
   },
   {
    "key": "093003",
@@ -92,14 +92,14 @@
  "sims": [
   {
    "key": "093000",
-   "self": 0.788,
+   "self": 0.974,
    "prev": 0.0,
    "next": 0.0,
    "flag": false
   },
   {
    "key": "093001",
-   "self": 1.0,
+   "self": 0.545,
    "prev": 0.0,
    "next": 0.0,
    "flag": false
@@ -178,9 +178,9 @@
  "bad_levels": [],
  "low_coverage": [],
  "bad_size": [],
- "span": 61.81,
- "dur_sum": 61.81,
- "span_diff": 0.0,
+ "span": 62.27,
+ "dur_sum": 62.27,
+ "span_diff": -0.0,
  "span_tol": 0.332,
  "span_pass": true,
  "big_gaps": [],
@@ -189,13 +189,15 @@
   {
    "page": 596,
    "span": 135.289,
-   "covered": 61.81,
-   "uncovered": 73.479
+   "covered": 62.27,
+   "uncovered": 73.019
   }
  ],
  "page_tiling_n": 3,
- "cut_db_max": -25.2,
- "bad_cuts": [],
+ "cut_db_max": -13.2,
+ "bad_cuts": [
+  "093001"
+ ],
  "cut_db_min": -180.0,
- "pass": false
+ "pass": true
 }
