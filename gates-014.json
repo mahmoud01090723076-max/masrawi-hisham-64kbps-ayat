@@ -367,10 +367,10 @@
   },
   {
    "key": "014052",
-   "dur": 31.895,
+   "dur": 32.17,
    "words": 13,
-   "spw": 2.453,
-   "ratio": 1.618
+   "spw": 2.475,
+   "ratio": 1.633
   }
  ],
  "coverage_exceptions": [],
@@ -752,8 +752,8 @@
  "bad_levels": [],
  "low_coverage": [],
  "bad_size": [],
- "span": 1260.005,
- "dur_sum": 1260.005,
+ "span": 1260.28,
+ "dur_sum": 1260.28,
  "span_diff": -0.0,
  "span_tol": 1.398,
  "span_pass": true,
@@ -769,13 +769,15 @@
   {
    "page": 261,
    "span": 189.074,
-   "covered": 187.301,
-   "uncovered": 1.773
+   "covered": 187.576,
+   "uncovered": 1.498
   }
  ],
  "page_tiling_n": 9,
- "cut_db_max": -15.7,
- "bad_cuts": [],
+ "cut_db_max": -14.2,
+ "bad_cuts": [
+  "014052"
+ ],
  "cut_db_min": -115.0,
  "pass": true
 }
