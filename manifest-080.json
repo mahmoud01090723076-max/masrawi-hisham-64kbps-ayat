@@ -1,0 +1,940 @@
+{
+ "surah": 80,
+ "pages": [
+  584,
+  585,
+  586,
+  587
+ ],
+ "total_audio": 745.01,
+ "repaired": [
+  "080041"
+ ],
+ "page_spans": {
+  "584": [
+   0.0,
+   188.238
+  ],
+  "585": [
+   188.238,
+   407.719
+  ],
+  "586": [
+   407.719,
+   567.118
+  ],
+  "587": [
+   567.118,
+   745.012
+  ]
+ },
+ "page_overlaps": {},
+ "files": [
+  {
+   "key": "080000",
+   "kind": "basmalah",
+   "start": 188.53,
+   "end": 192.955,
+   "dur": 4.425,
+   "lufs": -18.99,
+   "tp": -9.55,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 36197,
+   "cut_db_start": -105.6,
+   "cut_db_end": -35.3,
+   "asr_coverage": null,
+   "asr": "باسم الله الرحمن الرحيم"
+  },
+  {
+   "key": "080001",
+   "kind": "ayah",
+   "start": 192.955,
+   "end": 196.84,
+   "dur": 3.885,
+   "lufs": -19.01,
+   "tp": -8.89,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 31808,
+   "cut_db_start": -35.3,
+   "cut_db_end": -180.0,
+   "asr_coverage": [
+    2,
+    2
+   ],
+   "asr": "عبس وتوالى",
+   "expected": "عَبَسَ وَتَوَلَّىٰٓ"
+  },
+  {
+   "key": "080002",
+   "kind": "ayah",
+   "start": 196.84,
+   "end": 201.835,
+   "dur": 4.995,
+   "lufs": -19.02,
+   "tp": -11.57,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 40795,
+   "cut_db_start": -180.0,
+   "cut_db_end": -31.2,
+   "asr_coverage": [
+    2,
+    3
+   ],
+   "asr": "أنجاءه الأعمة",
+   "expected": "أَن جَآءَهُ ٱلۡأَعۡمَىٰ"
+  },
+  {
+   "key": "080003",
+   "kind": "ayah",
+   "start": 201.835,
+   "end": 206.3,
+   "dur": 4.465,
+   "lufs": -19.02,
+   "tp": -9.35,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 36406,
+   "cut_db_start": -31.2,
+   "cut_db_end": -31.6,
+   "asr_coverage": [
+    4,
+    4
+   ],
+   "asr": "وما يُدريك لعلىه يزكا",
+   "expected": "وَمَا يُدۡرِيكَ لَعَلَّهُۥ يَزَّكَّىٰٓ"
+  },
+  {
+   "key": "080004",
+   "kind": "ayah",
+   "start": 206.3,
+   "end": 212.87,
+   "dur": 6.57,
+   "lufs": -18.94,
+   "tp": -9.13,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 53333,
+   "cut_db_start": -31.6,
+   "cut_db_end": -29.4,
+   "asr_coverage": [
+    4,
+    4
+   ],
+   "asr": "أو يذكر فتنفعه الذكره",
+   "expected": "أَوۡ يَذَّكَّرُ فَتَنفَعَهُ ٱلذِّكۡرَىٰٓ"
+  },
+  {
+   "key": "080005",
+   "kind": "ayah",
+   "start": 212.87,
+   "end": 215.54,
+   "dur": 2.67,
+   "lufs": -18.99,
+   "tp": -10.93,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 22195,
+   "cut_db_start": -29.4,
+   "cut_db_end": -29.1,
+   "asr_coverage": [
+    1,
+    3
+   ],
+   "asr": "أما ما نستونا",
+   "expected": "أَمَّا مَنِ ٱسۡتَغۡنَىٰ"
+  },
+  {
+   "key": "080006",
+   "kind": "ayah",
+   "start": 215.54,
+   "end": 220.28,
+   "dur": 4.74,
+   "lufs": -19.0,
+   "tp": -9.3,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 38705,
+   "cut_db_start": -29.1,
+   "cut_db_end": -24.5,
+   "asr_coverage": [
+    3,
+    3
+   ],
+   "asr": "فأنت له تصده",
+   "expected": "فَأَنتَ لَهُۥ تَصَدَّىٰ"
+  },
+  {
+   "key": "080007",
+   "kind": "ayah",
+   "start": 220.28,
+   "end": 225.35,
+   "dur": 5.07,
+   "lufs": -19.01,
+   "tp": -9.15,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 41421,
+   "cut_db_start": -24.5,
+   "cut_db_end": -32.2,
+   "asr_coverage": [
+    3,
+    4
+   ],
+   "asr": "ومعليك إلا يزكه",
+   "expected": "وَمَا عَلَيۡكَ أَلَّا يَزَّكَّىٰ"
+  },
+  {
+   "key": "080008",
+   "kind": "ayah",
+   "start": 225.35,
+   "end": 232.63,
+   "dur": 7.28,
+   "lufs": -19.0,
+   "tp": -10.17,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 58976,
+   "cut_db_start": -32.2,
+   "cut_db_end": -25.6,
+   "asr_coverage": [
+    4,
+    4
+   ],
+   "asr": "وأنما من جاءك يسعه",
+   "expected": "وَأَمَّا مَن جَآءَكَ يَسۡعَىٰ"
+  },
+  {
+   "key": "080009",
+   "kind": "ayah",
+   "start": 232.63,
+   "end": 235.275,
+   "dur": 2.645,
+   "lufs": -19.0,
+   "tp": -8.89,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 21986,
+   "cut_db_start": -25.6,
+   "cut_db_end": -22.9,
+   "asr_coverage": [
+    2,
+    2
+   ],
+   "asr": "وهو يخشى",
+   "expected": "وَهُوَ يَخۡشَىٰ"
+  },
+  {
+   "key": "080010",
+   "kind": "ayah",
+   "start": 235.275,
+   "end": 239.04,
+   "dur": 3.765,
+   "lufs": -18.99,
+   "tp": -9.71,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 30973,
+   "cut_db_start": -22.9,
+   "cut_db_end": -23.7,
+   "asr_coverage": [
+    2,
+    3
+   ],
+   "asr": "فأنت لها",
+   "expected": "فَأَنتَ عَنۡهُ تَلَهَّىٰ"
+  },
+  {
+   "key": "080011",
+   "kind": "ayah",
+   "start": 239.04,
+   "end": 244.53,
+   "dur": 5.49,
+   "lufs": -19.0,
+   "tp": -9.92,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 44765,
+   "cut_db_start": -23.7,
+   "cut_db_end": -31.8,
+   "asr_coverage": [
+    3,
+    3
+   ],
+   "asr": "كلا إنا تذكره",
+   "expected": "كَلَّآ إِنَّهَا تَذۡكِرَةࣱ"
+  },
+  {
+   "key": "080012",
+   "kind": "ayah",
+   "start": 244.53,
+   "end": 250.525,
+   "dur": 5.995,
+   "lufs": -19.0,
+   "tp": -9.71,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 48736,
+   "cut_db_start": -31.8,
+   "cut_db_end": -25.4,
+   "asr_coverage": [
+    3,
+    3
+   ],
+   "asr": "فمن شاعة ذكره",
+   "expected": "فَمَن شَآءَ ذَكَرَهُۥ"
+  },
+  {
+   "key": "080013",
+   "kind": "ayah",
+   "start": 250.525,
+   "end": 254.58,
+   "dur": 4.055,
+   "lufs": -18.98,
+   "tp": -9.96,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 33271,
+   "cut_db_start": -25.4,
+   "cut_db_end": -25.8,
+   "asr_coverage": [
+    3,
+    3
+   ],
+   "asr": "في صخف مكر رمه",
+   "expected": "فِي صُحُفࣲ مُّكَرَّمَةࣲ"
+  },
+  {
+   "key": "080014",
+   "kind": "ayah",
+   "start": 254.58,
+   "end": 259.3,
+   "dur": 4.72,
+   "lufs": -19.01,
+   "tp": -9.5,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 38496,
+   "cut_db_start": -25.8,
+   "cut_db_end": -29.1,
+   "asr_coverage": [
+    2,
+    2
+   ],
+   "asr": "مرخوعة متهارة",
+   "expected": "مَّرۡفُوعَةࣲ مُّطَهَّرَةِۭ"
+  },
+  {
+   "key": "080015",
+   "kind": "ayah",
+   "start": 259.3,
+   "end": 261.39,
+   "dur": 2.09,
+   "lufs": -19.0,
+   "tp": -10.24,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 17598,
+   "cut_db_start": -29.1,
+   "cut_db_end": -29.2,
+   "asr_coverage": [
+    2,
+    2
+   ],
+   "asr": "بأيدي سفرة",
+   "expected": "بِأَيۡدِي سَفَرَةࣲ"
+  },
+  {
+   "key": "080016",
+   "kind": "ayah",
+   "start": 261.39,
+   "end": 265.71,
+   "dur": 4.32,
+   "lufs": -18.98,
+   "tp": -10.1,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 35361,
+   "cut_db_start": -29.2,
+   "cut_db_end": -28.8,
+   "asr_coverage": [
+    2,
+    2
+   ],
+   "asr": "كرام مباررة",
+   "expected": "كِرَامِۭ بَرَرَةࣲ"
+  },
+  {
+   "key": "080017",
+   "kind": "ayah",
+   "start": 265.71,
+   "end": 273.12,
+   "dur": 7.41,
+   "lufs": -19.0,
+   "tp": -9.11,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 60021,
+   "cut_db_start": -28.8,
+   "cut_db_end": -26.3,
+   "asr_coverage": [
+    4,
+    4
+   ],
+   "asr": "كتل الإنسان ما أكفره",
+   "expected": "قُتِلَ ٱلۡإِنسَٰنُ مَآ أَكۡفَرَهُۥ"
+  },
+  {
+   "key": "080018",
+   "kind": "ayah",
+   "start": 273.12,
+   "end": 277.09,
+   "dur": 3.97,
+   "lufs": -18.99,
+   "tp": -8.87,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 32435,
+   "cut_db_start": -26.3,
+   "cut_db_end": -27.9,
+   "asr_coverage": [
+    4,
+    4
+   ],
+   "asr": "من أي شيء خلقه",
+   "expected": "مِنۡ أَيِّ شَيۡءٍ خَلَقَهُۥ"
+  },
+  {
+   "key": "080019",
+   "kind": "ayah",
+   "start": 277.09,
+   "end": 282.8,
+   "dur": 5.71,
+   "lufs": -18.99,
+   "tp": -9.02,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 46437,
+   "cut_db_start": -27.9,
+   "cut_db_end": -29.7,
+   "asr_coverage": [
+    4,
+    4
+   ],
+   "asr": "من نطفة خلقه فقدره",
+   "expected": "مِن نُّطۡفَةٍ خَلَقَهُۥ فَقَدَّرَهُۥ"
+  },
+  {
+   "key": "080020",
+   "kind": "ayah",
+   "start": 282.8,
+   "end": 287.365,
+   "dur": 4.565,
+   "lufs": -18.99,
+   "tp": -9.88,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 37242,
+   "cut_db_start": -29.7,
+   "cut_db_end": -23.6,
+   "asr_coverage": [
+    3,
+    3
+   ],
+   "asr": "ثم السبيل يسره",
+   "expected": "ثُمَّ ٱلسَّبِيلَ يَسَّرَهُۥ"
+  },
+  {
+   "key": "080021",
+   "kind": "ayah",
+   "start": 287.365,
+   "end": 291.95,
+   "dur": 4.585,
+   "lufs": -19.0,
+   "tp": -10.29,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 37451,
+   "cut_db_start": -23.6,
+   "cut_db_end": -23.0,
+   "asr_coverage": [
+    3,
+    3
+   ],
+   "asr": "ثم آماته فقبره",
+   "expected": "ثُمَّ أَمَاتَهُۥ فَأَقۡبَرَهُۥ"
+  },
+  {
+   "key": "080022",
+   "kind": "ayah",
+   "start": 291.95,
+   "end": 298.5,
+   "dur": 6.55,
+   "lufs": -18.97,
+   "tp": -10.21,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 53124,
+   "cut_db_start": -23.0,
+   "cut_db_end": -26.4,
+   "asr_coverage": [
+    4,
+    4
+   ],
+   "asr": "ثم اذا شاء الاشره",
+   "expected": "ثُمَّ إِذَا شَآءَ أَنشَرَهُۥ"
+  },
+  {
+   "key": "080023",
+   "kind": "ayah",
+   "start": 298.5,
+   "end": 304.88,
+   "dur": 6.38,
+   "lufs": -18.98,
+   "tp": -10.44,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 51870,
+   "cut_db_start": -26.4,
+   "cut_db_end": -23.0,
+   "asr_coverage": [
+    5,
+    5
+   ],
+   "asr": "كل للما يقضي ما أمره",
+   "expected": "كَلَّا لَمَّا يَقۡضِ مَآ أَمَرَهُۥ"
+  },
+  {
+   "key": "080024",
+   "kind": "ayah",
+   "start": 304.88,
+   "end": 310.895,
+   "dur": 6.015,
+   "lufs": -19.01,
+   "tp": -10.28,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 48945,
+   "cut_db_start": -23.0,
+   "cut_db_end": -25.1,
+   "asr_coverage": [
+    3,
+    4
+   ],
+   "asr": "فاليعظر الإنسان إلى قواامه",
+   "expected": "فَلۡيَنظُرِ ٱلۡإِنسَٰنُ إِلَىٰ طَعَامِهِۦٓ"
+  },
+  {
+   "key": "080025",
+   "kind": "ayah",
+   "start": 310.895,
+   "end": 317.295,
+   "dur": 6.4,
+   "lufs": -19.01,
+   "tp": -9.11,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 51870,
+   "cut_db_start": -25.1,
+   "cut_db_end": -24.8,
+   "asr_coverage": [
+    4,
+    4
+   ],
+   "asr": "إننا صببنا الماء صبا",
+   "expected": "أَنَّا صَبَبۡنَا ٱلۡمَآءَ صَبࣰّا"
+  },
+  {
+   "key": "080026",
+   "kind": "ayah",
+   "start": 317.295,
+   "end": 323.0,
+   "dur": 5.705,
+   "lufs": -19.0,
+   "tp": -8.75,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 46437,
+   "cut_db_start": -24.8,
+   "cut_db_end": -35.8,
+   "asr_coverage": [
+    4,
+    4
+   ],
+   "asr": "ثم شققنا الأرض شققا",
+   "expected": "ثُمَّ شَقَقۡنَا ٱلۡأَرۡضَ شَقࣰّا"
+  },
+  {
+   "key": "080027",
+   "kind": "ayah",
+   "start": 323.0,
+   "end": 327.82,
+   "dur": 4.82,
+   "lufs": -19.01,
+   "tp": -9.94,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 39332,
+   "cut_db_start": -35.8,
+   "cut_db_end": -27.0,
+   "asr_coverage": [
+    3,
+    3
+   ],
+   "asr": "فأمبتنا فيها حبا",
+   "expected": "فَأَنۢبَتۡنَا فِيهَا حَبࣰّا"
+  },
+  {
+   "key": "080028",
+   "kind": "ayah",
+   "start": 327.82,
+   "end": 332.215,
+   "dur": 4.395,
+   "lufs": -18.98,
+   "tp": -8.59,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 35988,
+   "cut_db_start": -27.0,
+   "cut_db_end": -23.5,
+   "asr_coverage": [
+    2,
+    2
+   ],
+   "asr": "وعينبا وقضبا",
+   "expected": "وَعِنَبࣰا وَقَضۡبࣰا"
+  },
+  {
+   "key": "080029",
+   "kind": "ayah",
+   "start": 332.215,
+   "end": 336.61,
+   "dur": 4.395,
+   "lufs": -19.02,
+   "tp": -9.32,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 35988,
+   "cut_db_start": -23.5,
+   "cut_db_end": -24.9,
+   "asr_coverage": [
+    2,
+    2
+   ],
+   "asr": "وزيتون ونخلا",
+   "expected": "وَزَيۡتُونࣰا وَنَخۡلࣰا"
+  },
+  {
+   "key": "080030",
+   "kind": "ayah",
+   "start": 336.61,
+   "end": 341.37,
+   "dur": 4.76,
+   "lufs": -19.0,
+   "tp": -9.66,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 38914,
+   "cut_db_start": -24.9,
+   "cut_db_end": -18.9,
+   "asr_coverage": [
+    2,
+    2
+   ],
+   "asr": "وحدائك غلبا",
+   "expected": "وَحَدَآئِقَ غُلۡبࣰا"
+  },
+  {
+   "key": "080031",
+   "kind": "ayah",
+   "start": 341.37,
+   "end": 345.965,
+   "dur": 4.595,
+   "lufs": -18.97,
+   "tp": -9.04,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 37451,
+   "cut_db_start": -18.9,
+   "cut_db_end": -24.3,
+   "asr_coverage": [
+    2,
+    2
+   ],
+   "asr": "وفكهتا وأبا",
+   "expected": "وَفَٰكِهَةࣰ وَأَبࣰّا"
+  },
+  {
+   "key": "080032",
+   "kind": "ayah",
+   "start": 345.965,
+   "end": 350.64,
+   "dur": 4.675,
+   "lufs": -19.0,
+   "tp": -9.7,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 38078,
+   "cut_db_start": -24.3,
+   "cut_db_end": -22.9,
+   "asr_coverage": [
+    3,
+    3
+   ],
+   "asr": "ما تعلكم ولأن عامكم",
+   "expected": "مَّتَٰعࣰا لَّكُمۡ وَلِأَنۡعَٰمِكُمۡ"
+  },
+  {
+   "key": "080033",
+   "kind": "ayah",
+   "start": 350.64,
+   "end": 357.84,
+   "dur": 7.2,
+   "lufs": -19.0,
+   "tp": -10.27,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 58349,
+   "cut_db_start": -22.9,
+   "cut_db_end": -26.8,
+   "asr_coverage": [
+    3,
+    3
+   ],
+   "asr": "فإذا جاءت الصافة",
+   "expected": "فَإِذَا جَآءَتِ ٱلصَّآخَّةُ"
+  },
+  {
+   "key": "080034",
+   "kind": "ayah",
+   "start": 357.84,
+   "end": 363.05,
+   "dur": 5.21,
+   "lufs": -19.0,
+   "tp": -10.86,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 42466,
+   "cut_db_start": -26.8,
+   "cut_db_end": -17.4,
+   "asr_coverage": [
+    4,
+    5
+   ],
+   "asr": "يوم يفرم المرو من أخير",
+   "expected": "يَوۡمَ يَفِرُّ ٱلۡمَرۡءُ مِنۡ أَخِيهِ"
+  },
+  {
+   "key": "080035",
+   "kind": "ayah",
+   "start": 363.05,
+   "end": 367.5,
+   "dur": 4.45,
+   "lufs": -19.01,
+   "tp": -10.25,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 36406,
+   "cut_db_start": -17.4,
+   "cut_db_end": -17.5,
+   "asr_coverage": [
+    2,
+    2
+   ],
+   "asr": "وأمي وابيه",
+   "expected": "وَأُمِّهِۦ وَأَبِيهِ"
+  },
+  {
+   "key": "080036",
+   "kind": "ayah",
+   "start": 367.5,
+   "end": 373.56,
+   "dur": 6.06,
+   "lufs": -18.98,
+   "tp": -9.97,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 49154,
+   "cut_db_start": -17.5,
+   "cut_db_end": -35.1,
+   "asr_coverage": [
+    2,
+    2
+   ],
+   "asr": "وصاحبته وبنيه",
+   "expected": "وَصَٰحِبَتِهِۦ وَبَنِيهِ"
+  },
+  {
+   "key": "080037",
+   "kind": "ayah",
+   "start": 373.56,
+   "end": 382.785,
+   "dur": 9.225,
+   "lufs": -19.01,
+   "tp": -9.54,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 74649,
+   "cut_db_start": -35.1,
+   "cut_db_end": -39.2,
+   "asr_coverage": [
+    5,
+    6
+   ],
+   "asr": "لكل منهم يوم إذن شأن يغنيه",
+   "expected": "لِكُلِّ ٱمۡرِيࣲٕ مِّنۡهُمۡ يَوۡمَئِذࣲ شَأۡنࣱ يُغۡنِيهِ"
+  },
+  {
+   "key": "080038",
+   "kind": "ayah",
+   "start": 382.785,
+   "end": 387.64,
+   "dur": 4.855,
+   "lufs": -19.0,
+   "tp": -10.47,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 39541,
+   "cut_db_start": -39.2,
+   "cut_db_end": -36.4,
+   "asr_coverage": [
+    3,
+    3
+   ],
+   "asr": "وجو يوم إذن مصفرة",
+   "expected": "وُجُوهࣱ يَوۡمَئِذࣲ مُّسۡفِرَةࣱ"
+  },
+  {
+   "key": "080039",
+   "kind": "ayah",
+   "start": 387.64,
+   "end": 391.445,
+   "dur": 3.805,
+   "lufs": -19.0,
+   "tp": -9.57,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 31181,
+   "cut_db_start": -36.4,
+   "cut_db_end": -33.6,
+   "asr_coverage": [
+    2,
+    2
+   ],
+   "asr": "ضحكة مستبشرة",
+   "expected": "ضَاحِكَةࣱ مُّسۡتَبۡشِرَةࣱ"
+  },
+  {
+   "key": "080040",
+   "kind": "ayah",
+   "start": 391.445,
+   "end": 399.07,
+   "dur": 7.625,
+   "lufs": -19.01,
+   "tp": -9.89,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 61693,
+   "cut_db_start": -33.6,
+   "cut_db_end": -30.9,
+   "asr_coverage": [
+    4,
+    4
+   ],
+   "asr": "وجو يوم إذن عليها غبرة",
+   "expected": "وَوُجُوهࣱ يَوۡمَئِذٍ عَلَيۡهَا غَبَرَةࣱ"
+  },
+  {
+   "key": "080041",
+   "kind": "ayah",
+   "start": 399.07,
+   "end": 404.99,
+   "dur": 5.92,
+   "lufs": -18.99,
+   "tp": -9.46,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 48109,
+   "cut_db_start": -30.9,
+   "cut_db_end": -25.4,
+   "asr_coverage": [
+    1,
+    2
+   ],
+   "asr": "ترحقها قطرة ولائك من",
+   "expected": "تَرۡهَقُهَا قَتَرَةٌ"
+  },
+  {
+   "key": "080042",
+   "kind": "ayah",
+   "start": 404.99,
+   "end": 408.27,
+   "dur": 3.28,
+   "lufs": -19.0,
+   "tp": -8.23,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 27002,
+   "cut_db_start": -25.4,
+   "cut_db_end": -31.3,
+   "asr_coverage": [
+    1,
+    4
+   ],
+   "asr": "كفرات الفنجارة بسم الله",
+   "expected": "أُوْلَٰٓئِكَ هُمُ ٱلۡكَفَرَةُ ٱلۡفَجَرَةُ",
+   "removed": [
+    {
+     "type": "basmalah",
+     "seconds": 0.44,
+     "text": "بسم الله"
+    }
+   ]
+  }
+ ]
+}
