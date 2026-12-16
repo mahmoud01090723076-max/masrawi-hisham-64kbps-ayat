@@ -1,0 +1,172 @@
+{
+ "surah": 104,
+ "n_files": 10,
+ "expected_keys": 10,
+ "missing": [],
+ "extra": [],
+ "coverage_pct": 0.889,
+ "coverage_pass": true,
+ "median_spw": 1.374,
+ "ratios": [
+  {
+   "key": "104001",
+   "dur": 5.005,
+   "words": 4,
+   "spw": 1.251,
+   "ratio": 0.91
+  },
+  {
+   "key": "104002",
+   "dur": 5.49,
+   "words": 4,
+   "spw": 1.373,
+   "ratio": 0.999
+  },
+  {
+   "key": "104003",
+   "dur": 5.715,
+   "words": 4,
+   "spw": 1.429,
+   "ratio": 1.04
+  },
+  {
+   "key": "104004",
+   "dur": 5.53,
+   "words": 4,
+   "spw": 1.383,
+   "ratio": 1.007
+  },
+  {
+   "key": "104005",
+   "dur": 5.03,
+   "words": 4,
+   "spw": 1.258,
+   "ratio": 0.916
+  },
+  {
+   "key": "104006",
+   "dur": 2.67,
+   "words": 3,
+   "spw": 0.89,
+   "ratio": 0.648
+  },
+  {
+   "key": "104007",
+   "dur": 5.495,
+   "words": 4,
+   "spw": 1.374,
+   "ratio": 1.0
+  },
+  {
+   "key": "104008",
+   "dur": 5.33,
+   "words": 3,
+   "spw": 1.777,
+   "ratio": 1.293
+  },
+  {
+   "key": "104009",
+   "dur": 4.54,
+   "words": 3,
+   "spw": 1.513,
+   "ratio": 1.101
+  }
+ ],
+ "coverage_exceptions": [],
+ "coverage_n": 9,
+ "sim_flags": [],
+ "sims": [
+  {
+   "key": "104000",
+   "self": 0.895,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "104001",
+   "self": 0.839,
+   "prev": 0.0,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "104002",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.25,
+   "flag": false
+  },
+  {
+   "key": "104003",
+   "self": 1.0,
+   "prev": 0.25,
+   "next": 0.25,
+   "flag": false
+  },
+  {
+   "key": "104004",
+   "self": 1.0,
+   "prev": 0.0,
+   "next": 0.25,
+   "flag": false
+  },
+  {
+   "key": "104005",
+   "self": 0.75,
+   "prev": 0.25,
+   "next": 0.0,
+   "flag": false
+  },
+  {
+   "key": "104006",
+   "self": 1.0,
+   "prev": 0.25,
+   "next": 0.25,
+   "flag": false
+  },
+  {
+   "key": "104007",
+   "self": 1.0,
+   "prev": 0.333,
+   "next": 0.333,
+   "flag": false
+  },
+  {
+   "key": "104008",
+   "self": 1.0,
+   "prev": 0.25,
+   "next": 0.333,
+   "flag": false
+  },
+  {
+   "key": "104009",
+   "self": 1.0,
+   "prev": 0.333,
+   "next": 0.0,
+   "flag": false
+  }
+ ],
+ "bad_levels": [],
+ "low_coverage": [],
+ "bad_size": [],
+ "span": 48.94,
+ "dur_sum": 48.94,
+ "span_diff": 0.0,
+ "span_tol": 0.28,
+ "span_pass": true,
+ "tail_gap": 0.0,
+ "page_gaps": [
+  {
+   "page": 601,
+   "span": 107.729,
+   "covered": 48.94,
+   "uncovered": 58.789
+  }
+ ],
+ "page_tiling_n": 3,
+ "cut_db_max": -17.0,
+ "bad_cuts": [],
+ "cut_db_min": -180.0,
+ "pass": true
+}
