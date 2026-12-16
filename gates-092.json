@@ -4,7 +4,7 @@
  "expected_keys": 22,
  "missing": [],
  "extra": [],
- "coverage_pct": 0.905,
+ "coverage_pct": 0.857,
  "coverage_pass": true,
  "median_spw": 1.42,
  "ratios": [
@@ -45,24 +45,24 @@
   },
   {
    "key": "092006",
-   "dur": 3.89,
+   "dur": 3.485,
    "words": 2,
-   "spw": 1.945,
-   "ratio": 1.37
+   "spw": 1.742,
+   "ratio": 1.227
   },
   {
    "key": "092007",
-   "dur": 2.025,
+   "dur": 4.5,
    "words": 2,
-   "spw": 1.012,
-   "ratio": 0.713
+   "spw": 2.25,
+   "ratio": 1.585
   },
   {
    "key": "092008",
-   "dur": 7.09,
+   "dur": 5.02,
    "words": 4,
-   "spw": 1.772,
-   "ratio": 1.248
+   "spw": 1.255,
+   "ratio": 0.884
   },
   {
    "key": "092009",
@@ -211,15 +211,15 @@
   },
   {
    "key": "092007",
-   "self": 0.571,
+   "self": 1.0,
    "prev": 0.0,
    "next": 0.0,
    "flag": false
   },
   {
    "key": "092008",
-   "self": 0.769,
-   "prev": 0.5,
+   "self": 0.909,
+   "prev": 0.0,
    "next": 0.0,
    "flag": false
   },
