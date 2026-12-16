@@ -545,14 +545,14 @@
    "start": 300.44,
    "end": 305.602,
    "dur": 5.162,
-   "lufs": -18.98,
-   "tp": -8.37,
+   "lufs": -19.01,
+   "tp": -9.02,
    "lra": 0.0,
    "clip": 0,
    "norm_type": "gain",
-   "size": 155315,
+   "size": 42048,
    "cut_db_start": -28.2,
-   "cut_db_end": -25.2,
+   "cut_db_end": -18.6,
    "asr_coverage": [
     1,
     4
