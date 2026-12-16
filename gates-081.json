@@ -10,10 +10,10 @@
  "ratios": [
   {
    "key": "081001",
-   "dur": 3.16,
+   "dur": 3.56,
    "words": 3,
-   "spw": 1.053,
-   "ratio": 0.739
+   "spw": 1.187,
+   "ratio": 0.833
   },
   {
    "key": "081002",
@@ -218,7 +218,7 @@
  "sims": [
   {
    "key": "081000",
-   "self": 0.889,
+   "self": 0.974,
    "prev": 0.0,
    "next": 0.0,
    "flag": false
@@ -430,21 +430,14 @@
  "bad_levels": [],
  "low_coverage": [],
  "bad_size": [],
- "span": 159.085,
- "dur_sum": 159.085,
+ "span": 159.7,
+ "dur_sum": 159.7,
  "span_diff": 0.0,
  "span_tol": 0.8,
  "span_pass": true,
  "big_gaps": [],
  "tail_gap": 0.0,
- "page_gaps": [
-  {
-   "page": 586,
-   "span": 159.399,
-   "covered": 158.785,
-   "uncovered": 0.614
-  }
- ],
+ "page_gaps": [],
  "page_tiling_n": 3,
  "cut_db_max": -15.0,
  "bad_cuts": [],
