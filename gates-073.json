@@ -143,10 +143,10 @@
   },
   {
    "key": "073020",
-   "dur": 105.57,
+   "dur": 100.2,
    "words": 78,
-   "spw": 1.353,
-   "ratio": 0.999
+   "spw": 1.285,
+   "ratio": 0.948
   }
  ],
  "coverage_exceptions": [],
@@ -164,7 +164,7 @@
    "key": "073001",
    "self": 1.0,
    "prev": 0.0,
-   "next": 0.25,
+   "next": 0.0,
    "flag": false
   },
   {
@@ -185,20 +185,20 @@
    "key": "073004",
    "self": 1.0,
    "prev": 0.2,
-   "next": 0.2,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "073005",
    "self": 1.0,
-   "prev": 0.333,
-   "next": 0.25,
+   "prev": 0.0,
+   "next": 0.125,
    "flag": false
   },
   {
    "key": "073006",
    "self": 0.875,
-   "prev": 0.6,
+   "prev": 0.2,
    "next": 0.167,
    "flag": false
   },
@@ -206,14 +206,14 @@
    "key": "073007",
    "self": 1.0,
    "prev": 0.125,
-   "next": 0.167,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "073008",
    "self": 1.0,
    "prev": 0.0,
-   "next": 0.111,
+   "next": 0.0,
    "flag": false
   },
   {
@@ -227,13 +227,13 @@
    "key": "073010",
    "self": 1.0,
    "prev": 0.0,
-   "next": 0.167,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "073011",
    "self": 0.87,
-   "prev": 0.286,
+   "prev": 0.0,
    "next": 0.25,
    "flag": false
   },
@@ -248,27 +248,27 @@
    "key": "073013",
    "self": 0.826,
    "prev": 0.0,
-   "next": 0.125,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "073014",
    "self": 1.0,
-   "prev": 0.2,
-   "next": 0.091,
+   "prev": 0.0,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "073015",
    "self": 0.909,
-   "prev": 0.125,
-   "next": 0.5,
+   "prev": 0.0,
+   "next": 0.0,
    "flag": false
   },
   {
    "key": "073016",
    "self": 0.839,
-   "prev": 0.182,
+   "prev": 0.0,
    "next": 0.0,
    "flag": false
   },
@@ -276,7 +276,7 @@
    "key": "073017",
    "self": 1.0,
    "prev": 0.0,
-   "next": 0.167,
+   "next": 0.0,
    "flag": false
   },
   {
@@ -296,7 +296,7 @@
   {
    "key": "073020",
    "self": 0.91,
-   "prev": 0.556,
+   "prev": 0.222,
    "next": 0.0,
    "flag": false
   }
@@ -304,21 +304,23 @@
  "bad_levels": [],
  "low_coverage": [],
  "bad_size": [],
- "span": 284.375,
- "dur_sum": 284.375,
+ "span": 279.005,
+ "dur_sum": 279.005,
  "span_diff": 0.0,
  "span_tol": 0.566,
  "span_pass": true,
+ "big_gaps": [],
+ "tail_gap": 0.0,
  "page_gaps": [
   {
    "page": 575,
    "span": 187.324,
-   "covered": 106.039,
-   "uncovered": 81.285
+   "covered": 100.669,
+   "uncovered": 86.655
   }
  ],
  "page_tiling_n": 4,
- "cut_db_max": -18.0,
+ "cut_db_max": -15.7,
  "bad_cuts": [],
  "cut_db_min": -180.0,
  "pass": true
