@@ -10,10 +10,10 @@
  "ratios": [
   {
    "key": "057001",
-   "dur": 9.17,
+   "dur": 9.72,
    "words": 9,
-   "spw": 1.019,
-   "ratio": 0.739
+   "spw": 1.08,
+   "ratio": 0.783
   },
   {
    "key": "057002",
@@ -218,7 +218,7 @@
  "sims": [
   {
    "key": "057000",
-   "self": 0.889,
+   "self": 0.974,
    "prev": 0.0,
    "next": 0.0,
    "flag": false
@@ -430,8 +430,8 @@
  "bad_levels": [],
  "low_coverage": [],
  "bad_size": [],
- "span": 806.385,
- "dur_sum": 806.385,
+ "span": 807.165,
+ "dur_sum": 807.165,
  "span_diff": 0.0,
  "span_tol": 0.8,
  "span_pass": true,
@@ -441,8 +441,8 @@
   {
    "page": 537,
    "span": 187.403,
-   "covered": 34.353,
-   "uncovered": 153.05
+   "covered": 35.133,
+   "uncovered": 152.27
   },
   {
    "page": 541,
@@ -452,8 +452,10 @@
   }
  ],
  "page_tiling_n": 7,
- "cut_db_max": -16.3,
- "bad_cuts": [],
- "cut_db_min": -180.0,
+ "cut_db_max": -14.3,
+ "bad_cuts": [
+  "057001"
+ ],
+ "cut_db_min": -44.0,
  "pass": true
 }
